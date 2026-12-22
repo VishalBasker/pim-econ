@@ -38,7 +38,4 @@ These run from the files in this repository, with no API key.
 
 ## Notes
 
-- Candidate labels and benchmark questions were drafted by an LLM (Claude) and verified by both annotators.
-- Model: `claude-sonnet-5-5`. Its sampling temperature could not be set, so new runs may differ from the stored responses.
-- Mobility indicators are defined differently in each country and should not be compared in levels.
 - The source data remain under the terms of their original publishers.

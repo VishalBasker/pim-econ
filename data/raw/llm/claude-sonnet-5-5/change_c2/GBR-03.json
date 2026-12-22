@@ -1,0 +1,19 @@
+{
+  "document_id": "GBR-03",
+  "previous_document_id": "GBR-02",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\":[{\"dimension\":\"Dependants/family access\",\"score\":-2,\"reason\":\"International students can no longer bring dependants unless they are on postgraduate research programmes. The rule applies to courses starting from 1 January 2024. Exemptions remain for government-sponsored students, dependants already in the UK, and children born in the UK.\"},{\"dimension\":\"Graduate migration pathway\",\"score\":-1,\"reason\":\"Students can no longer switch into work routes before completing their studies. Degree-level students can still apply early for sponsored work routes if their job starts after the course ends, and PhD students can switch after 24 months. This restricts early transitions into work routes.\"}]}",
+  "changes": [
+    {
+      "dimension": "Dependants/family access",
+      "score": -2,
+      "reason": "International students can no longer bring dependants unless they are on postgraduate research programmes. The rule applies to courses starting from 1 January 2024. Exemptions remain for government-sponsored students, dependants already in the UK, and children born in the UK."
+    },
+    {
+      "dimension": "Graduate migration pathway",
+      "score": -1,
+      "reason": "Students can no longer switch into work routes before completing their studies. Degree-level students can still apply early for sponsored work routes if their job starts after the course ends, and PhD students can switch after 24 months. This restricts early transitions into work routes."
+    }
+  ],
+  "created": "2026-11-25T21:10:15.653871"
+}

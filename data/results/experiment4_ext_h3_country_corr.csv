@@ -1,0 +1,13 @@
+country,measure,value,n,note
+AUS,"corr(ln M, PROS)",0.01,7,
+AUS,"corr(ln M, PROS lag1)",0.418,6,
+AUS,"corr(d ln M, dPROS lag1)",0.115,5,
+CAN,"corr(ln M, PROS)",0.168,7,
+CAN,"corr(ln M, PROS lag1)",0.412,6,
+CAN,"corr(d ln M, dPROS lag1)",0.607,5,
+GBR,"corr(ln M, PROS)",0.351,7,
+GBR,"corr(ln M, PROS lag1)",0.814,6,
+GBR,"corr(d ln M, dPROS lag1)",0.852,5,
+USA,"corr(ln M, PROS)",0.85,6,
+USA,"corr(ln M, PROS lag1)",0.467,5,
+USA,"corr(d ln M, dPROS lag1)",0.982,4,

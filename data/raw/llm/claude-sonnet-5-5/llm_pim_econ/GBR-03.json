@@ -1,0 +1,50 @@
+{
+  "document_id": "GBR-03",
+  "method": "llm_pim_econ",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "pim-econ-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\": [{\"policy_category\": \"Dependants/family access\", \"policy_subcategory\": \"Dependant eligibility restriction\", \"provision_title\": \"Removal of right to bring dependants for most international students\", \"policy_provision\": \"International students may no longer bring dependants unless they are on postgraduate courses designated as research programmes, with the change applying to students starting courses from 1 January 2024.\", \"evidence_text\": \"Removing the right for international students to bring dependants unless they are on postgraduate courses currently designated as research programmes\", \"previous_policy_value\": \"International students on eligible postgraduate courses (including taught postgraduate courses) could bring dependants\", \"current_policy_value\": \"Only students on postgraduate research programmes can bring dependants (plus existing exemptions for government-sponsored students and children born in the UK); dependants already in the UK may extend, and students on taught postgraduate courses starting before 1 January 2024 may still bring dependants\", \"policy_direction\": \"restrictive\", \"policy_score\": -2, \"score_reason\": \"Removes an entitlement for most students, notably taught postgraduate students, to bring dependants. Existing dependants and pre-2024 course starters are protected, and some exemptions remain. The rules were laid on 17 July 2023 and are in force, and the dependant restriction applies to courses starting from 1 January 2024.\", \"affected_population\": \"International students on taught postgraduate and other non-research courses starting from 1 January 2024, and their prospective dependants\", \"impact_type\": \"direct\", \"financial_impact_type\": \"\", \"mobility_impact_type\": \"entry\", \"policy_announcement_date\": \"2023-05-23\", \"effective_date\": \"2024-01-01\", \"confidence_score\": 0.9}, {\"policy_category\": \"Graduate migration pathway\", \"policy_subcategory\": \"Switching from Student route to work routes\", \"provision_title\": \"Restriction on in-country switching before course completion\", \"policy_provision\": \"International students can no longer switch out of the Student route into work routes before completing their studies, except degree-level students switching to sponsored work routes with a start date after course completion, and PhD students after 24 months' study.\", \"evidence_text\": \"The switching restrictions will ensure that students are generally not switching in-country to another route until they have completed their courses. Students on courses at degree level or above will be able to apply before course completion to switch to sponsored work routes, as long as their employment start date is not before their course completion.\", \"previous_policy_value\": \"Students could switch out of the Student route into work routes before their studies were completed\", \"current_policy_value\": \"Switching generally only after course completion; degree-level students may apply earlier for sponsored work routes if employment starts after course completion; PhD students may switch after 24 months' study\", \"policy_direction\": \"restrictive\", \"policy_score\": -1, \"score_reason\": \"Removes the ability to switch to work routes before completing studies, which is a new restriction. Exceptions for degree-level students applying to sponsored work routes and PhD students after 24 months soften the effect, so it is moderately rather than strongly restrictive. The rules were laid on 17 July 2023 and are in force.\", \"affected_population\": \"International students in the UK on the Student route seeking to switch to work routes before completing their course\", \"impact_type\": \"direct\", \"financial_impact_type\": \"\", \"mobility_impact_type\": \"retention\", \"policy_announcement_date\": \"2023-05-23\", \"effective_date\": \"2023-07-17\", \"confidence_score\": 0.85}]}",
+  "provisions": [
+    {
+      "policy_category": "Dependants/family access",
+      "policy_subcategory": "Dependant eligibility restriction",
+      "provision_title": "Removal of right to bring dependants for most international students",
+      "policy_provision": "International students may no longer bring dependants unless they are on postgraduate courses designated as research programmes, with the change applying to students starting courses from 1 January 2024.",
+      "evidence_text": "Removing the right for international students to bring dependants unless they are on postgraduate courses currently designated as research programmes",
+      "previous_policy_value": "International students on eligible postgraduate courses (including taught postgraduate courses) could bring dependants",
+      "current_policy_value": "Only students on postgraduate research programmes can bring dependants (plus existing exemptions for government-sponsored students and children born in the UK); dependants already in the UK may extend, and students on taught postgraduate courses starting before 1 January 2024 may still bring dependants",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "score_reason": "Removes an entitlement for most students, notably taught postgraduate students, to bring dependants. Existing dependants and pre-2024 course starters are protected, and some exemptions remain. The rules were laid on 17 July 2023 and are in force, and the dependant restriction applies to courses starting from 1 January 2024.",
+      "affected_population": "International students on taught postgraduate and other non-research courses starting from 1 January 2024, and their prospective dependants",
+      "impact_type": "direct",
+      "financial_impact_type": "",
+      "mobility_impact_type": "entry",
+      "policy_announcement_date": "2023-05-23",
+      "effective_date": "2024-01-01",
+      "confidence_score": 0.9
+    },
+    {
+      "policy_category": "Graduate migration pathway",
+      "policy_subcategory": "Switching from Student route to work routes",
+      "provision_title": "Restriction on in-country switching before course completion",
+      "policy_provision": "International students can no longer switch out of the Student route into work routes before completing their studies, except degree-level students switching to sponsored work routes with a start date after course completion, and PhD students after 24 months' study.",
+      "evidence_text": "The switching restrictions will ensure that students are generally not switching in-country to another route until they have completed their courses. Students on courses at degree level or above will be able to apply before course completion to switch to sponsored work routes, as long as their employment start date is not before their course completion.",
+      "previous_policy_value": "Students could switch out of the Student route into work routes before their studies were completed",
+      "current_policy_value": "Switching generally only after course completion; degree-level students may apply earlier for sponsored work routes if employment starts after course completion; PhD students may switch after 24 months' study",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "score_reason": "Removes the ability to switch to work routes before completing studies, which is a new restriction. Exceptions for degree-level students applying to sponsored work routes and PhD students after 24 months soften the effect, so it is moderately rather than strongly restrictive. The rules were laid on 17 July 2023 and are in force.",
+      "affected_population": "International students in the UK on the Student route seeking to switch to work routes before completing their course",
+      "impact_type": "direct",
+      "financial_impact_type": "",
+      "mobility_impact_type": "retention",
+      "policy_announcement_date": "2023-05-23",
+      "effective_date": "2023-07-17",
+      "confidence_score": 0.85
+    }
+  ],
+  "created": "2026-11-25T20:27:35.060860"
+}

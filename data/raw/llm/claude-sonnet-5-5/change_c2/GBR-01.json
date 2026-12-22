@@ -1,0 +1,19 @@
+{
+  "document_id": "GBR-01",
+  "previous_document_id": "",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\":[{\"dimension\":\"Financial accessibility\",\"score\":1,\"reason\":\"Applicants who have spent over a year in the UK on their current visa no longer have to show maintenance funds again. Sabbatical officers and Foundation Programme students are exempt from maintenance evidence. Electronic bank statements and a wider range of accounts are now accepted.\"},{\"dimension\":\"Visa accessibility\",\"score\":1,\"reason\":\"Switching permissions are broader, so students can apply in-country unless they last held visitor or short-term student leave. The eight-year limit on postgraduate study is removed. Academic evidence requirements are reduced for compliant providers, and English language proof is needed only once. The reduced-documentation country list is extended to EEA states and Switzerland. EEA nationals now need a visa, but that affects a new group and is not a restriction on existing international students.\"}]}",
+  "changes": [
+    {
+      "dimension": "Financial accessibility",
+      "score": 1,
+      "reason": "Applicants who have spent over a year in the UK on their current visa no longer have to show maintenance funds again. Sabbatical officers and Foundation Programme students are exempt from maintenance evidence. Electronic bank statements and a wider range of accounts are now accepted."
+    },
+    {
+      "dimension": "Visa accessibility",
+      "score": 1,
+      "reason": "Switching permissions are broader, so students can apply in-country unless they last held visitor or short-term student leave. The eight-year limit on postgraduate study is removed. Academic evidence requirements are reduced for compliant providers, and English language proof is needed only once. The reduced-documentation country list is extended to EEA states and Switzerland. EEA nationals now need a visa, but that affects a new group and is not a restriction on existing international students."
+    }
+  ],
+  "created": "2026-11-25T21:10:12.683947"
+}

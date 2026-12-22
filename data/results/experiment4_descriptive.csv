@@ -1,0 +1,3 @@
+measure,value,n
+"corr(d ln M, dPROS same year)",0.345,23
+"corr(d ln M, dPROS lag 1 year)",0.491,23

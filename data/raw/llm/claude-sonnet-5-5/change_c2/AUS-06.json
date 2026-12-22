@@ -1,0 +1,24 @@
+{
+  "document_id": "AUS-06",
+  "previous_document_id": "AUS-03",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Post-study work opportunities\", \"score\": -2, \"reason\": \"The two-year 'nil' VAC extension for select degrees is closed from 1 July 2024. The Replacement stream is closed. Regional second-visa access is narrowed to applicants whose first visa was based on regional study and residence. All of these reduce the time graduates can stay and work after study.\"}, {\"dimension\": \"Graduate migration pathway\", \"score\": -1, \"reason\": \"The Subclass 485 maximum age falls from under 50 to 35 or under, with exceptions for Hong Kong/BNO passport holders and research Masters/PhD graduates. The Subclass 476 engineering graduate visa is closed. The Post-Vocational Education Work stream is restricted to VET qualifications, which narrows eligibility for the pathway. Some small easing comes from removing the pre-2011 first-student-visa restriction.\"}, {\"dimension\": \"Dependants/family access\", \"score\": -1, \"reason\": \"Closing the Subclass 476 visa, the Replacement stream and the nil-VAC extension removes the associated family-member and subsequent-entrant visa options. Family members of primary applicants lose these routes.\"}]}",
+  "changes": [
+    {
+      "dimension": "Post-study work opportunities",
+      "score": -2,
+      "reason": "The two-year 'nil' VAC extension for select degrees is closed from 1 July 2024. The Replacement stream is closed. Regional second-visa access is narrowed to applicants whose first visa was based on regional study and residence. All of these reduce the time graduates can stay and work after study."
+    },
+    {
+      "dimension": "Graduate migration pathway",
+      "score": -1,
+      "reason": "The Subclass 485 maximum age falls from under 50 to 35 or under, with exceptions for Hong Kong/BNO passport holders and research Masters/PhD graduates. The Subclass 476 engineering graduate visa is closed. The Post-Vocational Education Work stream is restricted to VET qualifications, which narrows eligibility for the pathway. Some small easing comes from removing the pre-2011 first-student-visa restriction."
+    },
+    {
+      "dimension": "Dependants/family access",
+      "score": -1,
+      "reason": "Closing the Subclass 476 visa, the Replacement stream and the nil-VAC extension removes the associated family-member and subsequent-entrant visa options. Family members of primary applicants lose these routes."
+    }
+  ],
+  "created": "2026-11-25T21:09:58.757700"
+}

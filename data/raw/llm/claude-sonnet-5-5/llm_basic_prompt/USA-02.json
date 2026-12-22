@@ -1,0 +1,145 @@
+{
+  "document_id": "USA-02",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": true,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Duration of stay / admission period\",\"provision_title\":\"Replace duration of status with fixed admission period for F, J, and I nonimmigrants (up to program length, max 4 years)\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Not stated (proposed rule; effective date of the final rule)\"},{\"policy_category\":\"Visa extension / stay procedures\",\"provision_title\":\"Require extension of stay (EOS) application to USCIS, with biometrics and possible interview, to remain beyond the fixed admission period\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Program transfer / change of educational level\",\"provision_title\":\"Require F-1 students to complete the first academic year at the initial school before transferring or changing educational objective, unless SEVP grants an exception\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Program transfer / change of educational level\",\"provision_title\":\"Prohibit graduate-level F-1 students from changing programs during a program of study\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Program transfer / change of educational level\",\"provision_title\":\"Allow only progression to a higher educational level in F-1 status; prohibit change to the same or a lower level\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Grace period after studies\",\"provision_title\":\"Reduce F-1 post-completion departure preparation period from 60 to 30 days\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Language training\",\"provision_title\":\"Limit language training students to an aggregate 24-month stay\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Program extensions\",\"provision_title\":\"Treat delays from academic probation, suspension, or repeated inability or unwillingness to complete the course as generally unacceptable reasons for program extension\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Work authorization\",\"provision_title\":\"Auto-extend on- and off-campus employment authorization for F students with a timely filed pending EOS, up to 240 days\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Work authorization\",\"provision_title\":\"Continued employment authorization up to 240 days for J-1 (employer-specific) and I nonimmigrants with a pending EOS; no continued authorization for J-2 after EAD expiry\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Status change / application abandonment\",\"provision_title\":\"Codify that a change of status application is deemed abandoned if the applicant departs the US while it is pending; set period-of-stay rules for prior approved changes of status\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Transition provisions\",\"provision_title\":\"Transition for current F and J students in D/S: stay until program end date on I-20/DS-2019 (max 4 years from the effective date) plus 60 days (F) or 30 days (J), without filing an EOS or paying a fee\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Effective date of the final rule (not stated)\"},{\"policy_category\":\"Transition provisions\",\"provision_title\":\"Pending OPT/STEM OPT applicants may remain lawfully in the US during the transition without filing an EOS\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Effective date of the final rule; applies to those filing within 6 months after it\"},{\"policy_category\":\"Transition provisions\",\"provision_title\":\"Automatic up to 240-day extension for I nonimmigrants transitioning from D/S\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Effective date of the final rule (not stated)\"},{\"policy_category\":\"Border admission / visa validity\",\"provision_title\":\"Change automatic visa revalidation for contiguous-territory travel (30 days or less) from 'shall' to 'may' admit, giving CBP discretion\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Unlawful presence / enforcement\",\"provision_title\":\"Overstays of fixed admission period begin accruing unlawful presence, triggering 3- and 10-year inadmissibility bars\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Administrative / regulatory\",\"provision_title\":\"Replace specific form names and numbers with general language in the regulations\",\"policy_direction\":\"supportive\",\"policy_score\":0,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Administrative / regulatory\",\"provision_title\":\"Add severability clause\",\"policy_direction\":\"restrictive\",\"policy_score\":0,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Foreign media (I) classification\",\"provision_title\":\"Limit I admission to the period needed to complete assignments (max 240 days, except certain PRC nationals); codify the foreign media organization definition and update eligibility evidence\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Duration of stay / admission period",
+      "provision_title": "Replace duration of status with fixed admission period for F, J, and I nonimmigrants (up to program length, max 4 years)",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Not stated (proposed rule; effective date of the final rule)"
+    },
+    {
+      "policy_category": "Visa extension / stay procedures",
+      "provision_title": "Require extension of stay (EOS) application to USCIS, with biometrics and possible interview, to remain beyond the fixed admission period",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Program transfer / change of educational level",
+      "provision_title": "Require F-1 students to complete the first academic year at the initial school before transferring or changing educational objective, unless SEVP grants an exception",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Program transfer / change of educational level",
+      "provision_title": "Prohibit graduate-level F-1 students from changing programs during a program of study",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Program transfer / change of educational level",
+      "provision_title": "Allow only progression to a higher educational level in F-1 status; prohibit change to the same or a lower level",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Grace period after studies",
+      "provision_title": "Reduce F-1 post-completion departure preparation period from 60 to 30 days",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Language training",
+      "provision_title": "Limit language training students to an aggregate 24-month stay",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Program extensions",
+      "provision_title": "Treat delays from academic probation, suspension, or repeated inability or unwillingness to complete the course as generally unacceptable reasons for program extension",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Work authorization",
+      "provision_title": "Auto-extend on- and off-campus employment authorization for F students with a timely filed pending EOS, up to 240 days",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Work authorization",
+      "provision_title": "Continued employment authorization up to 240 days for J-1 (employer-specific) and I nonimmigrants with a pending EOS; no continued authorization for J-2 after EAD expiry",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Status change / application abandonment",
+      "provision_title": "Codify that a change of status application is deemed abandoned if the applicant departs the US while it is pending; set period-of-stay rules for prior approved changes of status",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Transition provisions",
+      "provision_title": "Transition for current F and J students in D/S: stay until program end date on I-20/DS-2019 (max 4 years from the effective date) plus 60 days (F) or 30 days (J), without filing an EOS or paying a fee",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Effective date of the final rule (not stated)"
+    },
+    {
+      "policy_category": "Transition provisions",
+      "provision_title": "Pending OPT/STEM OPT applicants may remain lawfully in the US during the transition without filing an EOS",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Effective date of the final rule; applies to those filing within 6 months after it"
+    },
+    {
+      "policy_category": "Transition provisions",
+      "provision_title": "Automatic up to 240-day extension for I nonimmigrants transitioning from D/S",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Effective date of the final rule (not stated)"
+    },
+    {
+      "policy_category": "Border admission / visa validity",
+      "provision_title": "Change automatic visa revalidation for contiguous-territory travel (30 days or less) from 'shall' to 'may' admit, giving CBP discretion",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Unlawful presence / enforcement",
+      "provision_title": "Overstays of fixed admission period begin accruing unlawful presence, triggering 3- and 10-year inadmissibility bars",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Administrative / regulatory",
+      "provision_title": "Replace specific form names and numbers with general language in the regulations",
+      "policy_direction": "supportive",
+      "policy_score": 0,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Administrative / regulatory",
+      "provision_title": "Add severability clause",
+      "policy_direction": "restrictive",
+      "policy_score": 0,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Foreign media (I) classification",
+      "provision_title": "Limit I admission to the period needed to complete assignments (max 240 days, except certain PRC nationals); codify the foreign media organization definition and update eligibility evidence",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    }
+  ],
+  "created": "2026-11-25T20:24:52.451412"
+}

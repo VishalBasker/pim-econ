@@ -1,0 +1,54 @@
+{
+  "document_id": "USA-03",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Visa and entry restrictions\",\"provision_title\":\"Ban on visas and entry for F-1/M-1 students at fully online schools; students in the US must depart or transfer\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Fall 2020 semester (announced July 6, 2020)\"},{\"policy_category\":\"Study and enrollment requirements\",\"provision_title\":\"Students at in-person schools remain bound by existing regulations, with a maximum of one online class or three credit hours\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Fall 2020 semester\"},{\"policy_category\":\"Study and enrollment requirements\",\"provision_title\":\"Students at hybrid schools may take more than one online class or three credit hours, with I-20 certification by the school\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Fall 2020 semester\"},{\"policy_category\":\"Study and enrollment requirements\",\"provision_title\":\"Exemptions exclude F-1 students in English language training programs and M-1 vocational students, who may not take any online courses\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Fall 2020 semester\"},{\"policy_category\":\"Institutional compliance and reporting\",\"provision_title\":\"Schools must update SEVIS within 10 days if they switch to online-only or a student ends up with an entirely online course load\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Fall 2020 semester\"},{\"policy_category\":\"Status maintenance and enforcement\",\"provision_title\":\"Students in the US may not take a fully online course of study; they must leave or maintain status through a reduced course load or medical leave, with possible removal proceedings\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"Fall 2020 semester\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Visa and entry restrictions",
+      "provision_title": "Ban on visas and entry for F-1/M-1 students at fully online schools; students in the US must depart or transfer",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Fall 2020 semester (announced July 6, 2020)"
+    },
+    {
+      "policy_category": "Study and enrollment requirements",
+      "provision_title": "Students at in-person schools remain bound by existing regulations, with a maximum of one online class or three credit hours",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Fall 2020 semester"
+    },
+    {
+      "policy_category": "Study and enrollment requirements",
+      "provision_title": "Students at hybrid schools may take more than one online class or three credit hours, with I-20 certification by the school",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Fall 2020 semester"
+    },
+    {
+      "policy_category": "Study and enrollment requirements",
+      "provision_title": "Exemptions exclude F-1 students in English language training programs and M-1 vocational students, who may not take any online courses",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Fall 2020 semester"
+    },
+    {
+      "policy_category": "Institutional compliance and reporting",
+      "provision_title": "Schools must update SEVIS within 10 days if they switch to online-only or a student ends up with an entirely online course load",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Fall 2020 semester"
+    },
+    {
+      "policy_category": "Status maintenance and enforcement",
+      "provision_title": "Students in the US may not take a fully online course of study; they must leave or maintain status through a reduced course load or medical leave, with possible removal proceedings",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "Fall 2020 semester"
+    }
+  ],
+  "created": "2026-11-25T20:25:04.125568"
+}

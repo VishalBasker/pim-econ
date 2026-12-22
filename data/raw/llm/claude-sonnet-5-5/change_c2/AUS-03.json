@@ -1,0 +1,24 @@
+{
+  "document_id": "AUS-03",
+  "previous_document_id": "AUS-04",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Financial accessibility\", \"score\": -2, \"reason\": \"The financial capacity requirement for Student and Student Guardian visas is set at $29,710 for an individual student for applications lodged from 10 May 2024. Students must show more funds to qualify.\"}, {\"dimension\": \"Visa accessibility\", \"score\": -1, \"reason\": \"From 1 July 2024, holders of Visitor and Temporary Graduate visas can no longer apply for a Student visa onshore. New English language requirements also apply. The offsetting changes (TOEFL iBT reinstated, GS replacing GTE) are small.\"}, {\"dimension\": \"Post-study work opportunities\", \"score\": -1, \"reason\": \"From 1 July 2024, the Temporary Graduate visa is shorter and the maximum age drops to 35 (under 50 for research masters and PhD graduates). Indian nationals' initial stay periods are unchanged, and regional graduates may be eligible for a second visa.\"}]}",
+  "changes": [
+    {
+      "dimension": "Financial accessibility",
+      "score": -2,
+      "reason": "The financial capacity requirement for Student and Student Guardian visas is set at $29,710 for an individual student for applications lodged from 10 May 2024. Students must show more funds to qualify."
+    },
+    {
+      "dimension": "Visa accessibility",
+      "score": -1,
+      "reason": "From 1 July 2024, holders of Visitor and Temporary Graduate visas can no longer apply for a Student visa onshore. New English language requirements also apply. The offsetting changes (TOEFL iBT reinstated, GS replacing GTE) are small."
+    },
+    {
+      "dimension": "Post-study work opportunities",
+      "score": -1,
+      "reason": "From 1 July 2024, the Temporary Graduate visa is shorter and the maximum age drops to 35 (under 50 for research masters and PhD graduates). Indian nationals' initial stay periods are unchanged, and regional graduates may be eligible for a second visa."
+    }
+  ],
+  "created": "2026-11-25T21:09:53.539439"
+}

@@ -1,0 +1,75 @@
+{
+  "document_id": "CAN-02",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Enrollment/Admission caps\",\"provision_title\":\"Temporary two-year cap on international student permit applications (approx. 360,000 approved study permits in 2024, a 35% decrease from 2023)\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"2024 (announced January 2024; two-year period)\"},{\"policy_category\":\"Application integrity/Verification\",\"provision_title\":\"DLIs must confirm every letter of acceptance directly with IRCC for study permit applications from outside Canada\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2023-12-01\"},{\"policy_category\":\"Institutional recognition/Processing\",\"provision_title\":\"Recognized institution framework with priority processing of study permits for high-standard post-secondary DLIs\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Post-graduation work\",\"provision_title\":\"Assessment and reform of Post-Graduation Work Permit Program criteria to align with labour market, regional and Francophone immigration goals\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Financial requirements\",\"provision_title\":\"Increased cost-of-living financial requirement for study permits ($20,635 for single applicant in 2024, 75% of LICO), adjusted annually\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-01-01\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Waiver of 20-hour/week off-campus work limit extended only to April 30, 2024\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-04-30\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Possible future expansion of off-campus work hours to 30 hours per week during class\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Post-graduation work\",\"provision_title\":\"Online study time counting toward PGWP length ends for students starting programs on or after September 1, 2024\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-09-01\"},{\"policy_category\":\"Post-graduation work\",\"provision_title\":\"Temporary 18-month additional work permit for PGWP holders not extended; return to one PGWP per lifetime\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"2024 (for PGWPs expiring after Dec 31, 2023)\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Enrollment/Admission caps",
+      "provision_title": "Temporary two-year cap on international student permit applications (approx. 360,000 approved study permits in 2024, a 35% decrease from 2023)",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "2024 (announced January 2024; two-year period)"
+    },
+    {
+      "policy_category": "Application integrity/Verification",
+      "provision_title": "DLIs must confirm every letter of acceptance directly with IRCC for study permit applications from outside Canada",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2023-12-01"
+    },
+    {
+      "policy_category": "Institutional recognition/Processing",
+      "provision_title": "Recognized institution framework with priority processing of study permits for high-standard post-secondary DLIs",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Post-graduation work",
+      "provision_title": "Assessment and reform of Post-Graduation Work Permit Program criteria to align with labour market, regional and Francophone immigration goals",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Financial requirements",
+      "provision_title": "Increased cost-of-living financial requirement for study permits ($20,635 for single applicant in 2024, 75% of LICO), adjusted annually",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-01-01"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Waiver of 20-hour/week off-campus work limit extended only to April 30, 2024",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-04-30"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Possible future expansion of off-campus work hours to 30 hours per week during class",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Post-graduation work",
+      "provision_title": "Online study time counting toward PGWP length ends for students starting programs on or after September 1, 2024",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-09-01"
+    },
+    {
+      "policy_category": "Post-graduation work",
+      "provision_title": "Temporary 18-month additional work permit for PGWP holders not extended; return to one PGWP per lifetime",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "2024 (for PGWPs expiring after Dec 31, 2023)"
+    }
+  ],
+  "created": "2026-11-25T20:22:59.504407"
+}

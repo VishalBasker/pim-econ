@@ -1,0 +1,117 @@
+{
+  "document_id": "GBR-01",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Visa/admission route structure\",\"provision_title\":\"Introduction of Student and Child Student routes replacing Tier 4 (General) and Tier 4 (Child), with simplified rules\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020 at 0900\"},{\"policy_category\":\"Visa/admission route structure\",\"provision_title\":\"Closure of Tier 4 routes to new applications; applications made on or after the date decided under new Student rules even with CAS issued under Tier 4\",\"policy_direction\":\"restrictive\",\"policy_score\":0,\"effective_date\":\"5 October 2020 at 0900\"},{\"policy_category\":\"Eligibility / admission requirements\",\"provision_title\":\"EEA and Swiss nationals brought into the global system: must apply for a visa under Student rules, no longer entering on Free Movement\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 January 2021 (transition period end); rules from 5 October 2020\"},{\"policy_category\":\"Transitional arrangements\",\"provision_title\":\"In-UK EEA/Swiss applications under the Student rules before 1 January 2021 are rejected; applicants from outside the UK granted leave commencing on or after 1 January 2021\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 January 2021\"},{\"policy_category\":\"Post-arrival switching / extension of stay\",\"provision_title\":\"Increased switching permissions: students can apply for further permission in the UK if they meet Academic Progression and the new course starts within 28 days of expiry of current leave; wider range of prior sponsor and leave types eligible (excluding visitors, short-term students, Parent of a Child Student, Seasonal Worker, Domestic Worker)\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Study duration limits\",\"provision_title\":\"Removal of the eight-year time limit on postgraduate study\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Financial requirements\",\"provision_title\":\"No maintenance funds evidence required for applicants who have spent over one year in the UK on their current visa\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Financial requirements\",\"provision_title\":\"Maintenance exemption for Student Union Sabbatical Officers and Foundation Programme students\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Financial requirements\",\"provision_title\":\"Electronic bank statements accepted and wider range of accounts allowed for maintenance evidence\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Documentary evidence requirements\",\"provision_title\":\"Students at higher education providers with track record of compliance not routinely required to provide evidence of academic qualifications\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Documentary evidence requirements\",\"provision_title\":\"Reduced documentary evidence country list expanded to include all EEA countries and Switzerland\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"English language requirements\",\"provision_title\":\"English language proof needed only once; Malta and Ireland added to majority English-speaking countries list; UK GCSE/A-Level/Scottish Highers in English accepted (replacing Child Student 6-months-in-UK route)\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Security / academic vetting\",\"provision_title\":\"New Appendix ATAS consolidating Academic Technology Approval Scheme requirements, with list of exempt nationalities; ATAS condition changes apply to all applications made or granted on or after the date\",\"policy_direction\":\"restrictive\",\"policy_score\":0,\"effective_date\":\"5 October 2020 at 0900\"},{\"policy_category\":\"Dependants\",\"provision_title\":\"Student Dependent rules moved into Appendix ST; current Tier 4 holders can extend and bring dependants under new rules\",\"policy_direction\":\"supportive\",\"policy_score\":0,\"effective_date\":\"5 October 2020\"},{\"policy_category\":\"Appeals / administrative review\",\"provision_title\":\"Student routes included as eligible decisions for administrative review\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"5 October 2020\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Visa/admission route structure",
+      "provision_title": "Introduction of Student and Child Student routes replacing Tier 4 (General) and Tier 4 (Child), with simplified rules",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020 at 0900"
+    },
+    {
+      "policy_category": "Visa/admission route structure",
+      "provision_title": "Closure of Tier 4 routes to new applications; applications made on or after the date decided under new Student rules even with CAS issued under Tier 4",
+      "policy_direction": "restrictive",
+      "policy_score": 0,
+      "effective_date": "5 October 2020 at 0900"
+    },
+    {
+      "policy_category": "Eligibility / admission requirements",
+      "provision_title": "EEA and Swiss nationals brought into the global system: must apply for a visa under Student rules, no longer entering on Free Movement",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 January 2021 (transition period end); rules from 5 October 2020"
+    },
+    {
+      "policy_category": "Transitional arrangements",
+      "provision_title": "In-UK EEA/Swiss applications under the Student rules before 1 January 2021 are rejected; applicants from outside the UK granted leave commencing on or after 1 January 2021",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 January 2021"
+    },
+    {
+      "policy_category": "Post-arrival switching / extension of stay",
+      "provision_title": "Increased switching permissions: students can apply for further permission in the UK if they meet Academic Progression and the new course starts within 28 days of expiry of current leave; wider range of prior sponsor and leave types eligible (excluding visitors, short-term students, Parent of a Child Student, Seasonal Worker, Domestic Worker)",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Study duration limits",
+      "provision_title": "Removal of the eight-year time limit on postgraduate study",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Financial requirements",
+      "provision_title": "No maintenance funds evidence required for applicants who have spent over one year in the UK on their current visa",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Financial requirements",
+      "provision_title": "Maintenance exemption for Student Union Sabbatical Officers and Foundation Programme students",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Financial requirements",
+      "provision_title": "Electronic bank statements accepted and wider range of accounts allowed for maintenance evidence",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Documentary evidence requirements",
+      "provision_title": "Students at higher education providers with track record of compliance not routinely required to provide evidence of academic qualifications",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Documentary evidence requirements",
+      "provision_title": "Reduced documentary evidence country list expanded to include all EEA countries and Switzerland",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "English language requirements",
+      "provision_title": "English language proof needed only once; Malta and Ireland added to majority English-speaking countries list; UK GCSE/A-Level/Scottish Highers in English accepted (replacing Child Student 6-months-in-UK route)",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Security / academic vetting",
+      "provision_title": "New Appendix ATAS consolidating Academic Technology Approval Scheme requirements, with list of exempt nationalities; ATAS condition changes apply to all applications made or granted on or after the date",
+      "policy_direction": "restrictive",
+      "policy_score": 0,
+      "effective_date": "5 October 2020 at 0900"
+    },
+    {
+      "policy_category": "Dependants",
+      "provision_title": "Student Dependent rules moved into Appendix ST; current Tier 4 holders can extend and bring dependants under new rules",
+      "policy_direction": "supportive",
+      "policy_score": 0,
+      "effective_date": "5 October 2020"
+    },
+    {
+      "policy_category": "Appeals / administrative review",
+      "provision_title": "Student routes included as eligible decisions for administrative review",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "5 October 2020"
+    }
+  ],
+  "created": "2026-11-25T20:21:41.273683"
+}

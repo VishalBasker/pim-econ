@@ -1,0 +1,6 @@
+coefficient,n,estimate,p_HC1_z,p_HC1_t,p_HC3_t,p_permutation
+A: ln_M on revenue,23,0.967,0.0001,0.0009,0.0349,
+D: ln_M on revenue,23,0.7079,0.0008,0.0056,0.114,
+D: PCM on revenue,23,0.1875,0.0325,0.0537,0.2484,
+PROS lag 1 on ln_M,23,0.3946,0.0148,0.0299,0.1763,0.0968
+PROS lag 2 on ln_M,19,0.2015,0.6117,0.6239,0.7053,

@@ -1,0 +1,89 @@
+{
+  "document_id": "AUS-01",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Two-year extension of Temporary Graduate (subclass 485) Post-Study Work visa duration for select Bachelor and Master degrees in skills-shortage areas (and all Doctorates)\",\"policy_direction\":\"supportive\",\"policy_score\":2,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Additional Post-Study Work visa at no visa application charge (nil VAC) for eligible graduates with specified qualifications who have not yet received the extra two years, with the fee waiver extended to family unit members\",\"policy_direction\":\"supportive\",\"policy_score\":2,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Age limit (under 50) waived for applicants for the additional nil VAC Post-Study Work visa\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Visa application requirements\",\"provision_title\":\"Exemption from English language evidence, police check application evidence and first-visa grant criteria for applicants for the additional nil VAC Post-Study Work visa\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Up to three Post-Study Work stream visas (four Temporary Graduate visas in total) can be held, including the Replacement stream; the additional two years can be received only once\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Eligibility for the additional two years limited to qualifications specified by the Minister (based on the Skills Priority List, reviewed annually) and excluding Hong Kong/BN(O) passport holders; the nil VAC visa is unavailable to applicants on the regional pathway\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Temporary Graduate visa durations moved from regulations to published policy, giving the Minister flexibility; existing regional durations maintained\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Post-study work rights\",\"provision_title\":\"Regional residence conditions (visa condition 8610) applied to nil VAC visa holders, who must live, work and study in the relevant regional area\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Student visa (subclass 500) work hours cap raised from 40 to 48 hours per fortnight (including family members and bridging visa holders), replacing the pandemic-era removal of limits, which ends 30 June 2023\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Enforcement of student work hour cap reinstated after COVID-19 relaxation ended\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Student visa holders already working in aged care on 9 May 2023 may continue to work unrestricted hours in aged care until 31 December 2023\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"31 December 2023\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Two-year extension of Temporary Graduate (subclass 485) Post-Study Work visa duration for select Bachelor and Master degrees in skills-shortage areas (and all Doctorates)",
+      "policy_direction": "supportive",
+      "policy_score": 2,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Additional Post-Study Work visa at no visa application charge (nil VAC) for eligible graduates with specified qualifications who have not yet received the extra two years, with the fee waiver extended to family unit members",
+      "policy_direction": "supportive",
+      "policy_score": 2,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Age limit (under 50) waived for applicants for the additional nil VAC Post-Study Work visa",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Visa application requirements",
+      "provision_title": "Exemption from English language evidence, police check application evidence and first-visa grant criteria for applicants for the additional nil VAC Post-Study Work visa",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Up to three Post-Study Work stream visas (four Temporary Graduate visas in total) can be held, including the Replacement stream; the additional two years can be received only once",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Eligibility for the additional two years limited to qualifications specified by the Minister (based on the Skills Priority List, reviewed annually) and excluding Hong Kong/BN(O) passport holders; the nil VAC visa is unavailable to applicants on the regional pathway",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Temporary Graduate visa durations moved from regulations to published policy, giving the Minister flexibility; existing regional durations maintained",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Post-study work rights",
+      "provision_title": "Regional residence conditions (visa condition 8610) applied to nil VAC visa holders, who must live, work and study in the relevant regional area",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Student visa (subclass 500) work hours cap raised from 40 to 48 hours per fortnight (including family members and bridging visa holders), replacing the pandemic-era removal of limits, which ends 30 June 2023",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Enforcement of student work hour cap reinstated after COVID-19 relaxation ended",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Student visa holders already working in aged care on 9 May 2023 may continue to work unrestricted hours in aged care until 31 December 2023",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "31 December 2023"
+    }
+  ],
+  "created": "2026-11-25T20:23:38.979512"
+}

@@ -1,0 +1,26 @@
+{
+  "document_id": "USA-05",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\": [{\"policy_category\": \"Post-study work / OPT\", \"provision_title\": \"Addition of 22 fields of study to the DHS STEM Designated Degree Program List, making graduates eligible to apply for the 24-month STEM OPT extension (e.g., Data Science, Cloud Computing, Climate Science, Business Analytics, Industrial and Organizational Psychology)\", \"policy_direction\": \"supportive\", \"policy_score\": 2, \"effective_date\": \"2022-01-21\"}, {\"policy_category\": \"Post-study work / OPT\", \"provision_title\": \"No deletions made to the STEM list at this time; the public may still nominate CIP codes for addition or removal, and may resubmit nominations not addressed in this notice\", \"policy_direction\": \"supportive\", \"policy_score\": 1, \"effective_date\": \"2022-01-21\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Post-study work / OPT",
+      "provision_title": "Addition of 22 fields of study to the DHS STEM Designated Degree Program List, making graduates eligible to apply for the 24-month STEM OPT extension (e.g., Data Science, Cloud Computing, Climate Science, Business Analytics, Industrial and Organizational Psychology)",
+      "policy_direction": "supportive",
+      "policy_score": 2,
+      "effective_date": "2022-01-21"
+    },
+    {
+      "policy_category": "Post-study work / OPT",
+      "provision_title": "No deletions made to the STEM list at this time; the public may still nominate CIP codes for addition or removal, and may resubmit nominations not addressed in this notice",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2022-01-21"
+    }
+  ],
+  "created": "2026-11-25T20:25:26.755840"
+}

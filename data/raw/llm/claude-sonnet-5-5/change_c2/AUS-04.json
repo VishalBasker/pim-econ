@@ -1,0 +1,14 @@
+{
+  "document_id": "AUS-04",
+  "previous_document_id": "AUS-02",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Visa accessibility\", \"score\": -1, \"reason\": \"From 23 March 2024 the Genuine Temporary Entrant requirement is replaced by the Genuine Student requirement. Applicants must now answer detailed written questions (150-word limit, English only) and supply evidence on ties to their home country, economic circumstances, immigration history and study history. This is a heavier assessment burden and a more intensive screening step, though it is partly offset because intending to seek permanent residence later no longer counts against an applicant.\"}]}",
+  "changes": [
+    {
+      "dimension": "Visa accessibility",
+      "score": -1,
+      "reason": "From 23 March 2024 the Genuine Temporary Entrant requirement is replaced by the Genuine Student requirement. Applicants must now answer detailed written questions (150-word limit, English only) and supply evidence on ties to their home country, economic circumstances, immigration history and study history. This is a heavier assessment burden and a more intensive screening step, though it is partly offset because intending to seek permanent residence later no longer counts against an applicant."
+    }
+  ],
+  "created": "2026-11-25T21:16:01.669225"
+}

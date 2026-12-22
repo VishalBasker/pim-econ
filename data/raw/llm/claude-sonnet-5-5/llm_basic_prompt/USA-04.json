@@ -1,0 +1,61 @@
+{
+  "document_id": "USA-04",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Entry restrictions / visa suspension\",\"provision_title\":\"Suspension of F and J visa entry for PRC graduate students and researchers linked to entities supporting the military-civil fusion strategy\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"2020-06-01\"},{\"policy_category\":\"Visa revocation\",\"provision_title\":\"Secretary of State to consider revoking F and J visas of PRC nationals already in the U.S. who meet the Section 1 criteria\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"2020-06-01\"},{\"policy_category\":\"Enforcement\",\"provision_title\":\"Priority for removal of aliens who circumvent the proclamation through fraud, misrepresentation or illegal entry\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2020-06-01\"},{\"policy_category\":\"Security screening / review of programs\",\"provision_title\":\"Review of nonimmigrant and immigrant programs within 60 days, with recommendations for further measures against PRC technology acquisition\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Within 60 days of 2020-06-01\"},{\"policy_category\":\"Security screening / inadmissibility guidance\",\"provision_title\":\"Consideration of updated regulations and guidance on INA 212(a)(3)(D) inadmissibility provisions\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"not stated\"},{\"policy_category\":\"Exemptions / eligibility\",\"provision_title\":\"Exemptions from suspension (undergraduates, permanent residents, spouses of citizens/LPRs, military families, fields not contributing to military-civil fusion, law enforcement and national interest cases)\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2020-06-01\"},{\"policy_category\":\"Protection / humanitarian\",\"provision_title\":\"Preservation of the right to seek asylum, refugee status, withholding of removal and Convention Against Torture protection\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2020-06-01\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Entry restrictions / visa suspension",
+      "provision_title": "Suspension of F and J visa entry for PRC graduate students and researchers linked to entities supporting the military-civil fusion strategy",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "2020-06-01"
+    },
+    {
+      "policy_category": "Visa revocation",
+      "provision_title": "Secretary of State to consider revoking F and J visas of PRC nationals already in the U.S. who meet the Section 1 criteria",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "2020-06-01"
+    },
+    {
+      "policy_category": "Enforcement",
+      "provision_title": "Priority for removal of aliens who circumvent the proclamation through fraud, misrepresentation or illegal entry",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2020-06-01"
+    },
+    {
+      "policy_category": "Security screening / review of programs",
+      "provision_title": "Review of nonimmigrant and immigrant programs within 60 days, with recommendations for further measures against PRC technology acquisition",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Within 60 days of 2020-06-01"
+    },
+    {
+      "policy_category": "Security screening / inadmissibility guidance",
+      "provision_title": "Consideration of updated regulations and guidance on INA 212(a)(3)(D) inadmissibility provisions",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "not stated"
+    },
+    {
+      "policy_category": "Exemptions / eligibility",
+      "provision_title": "Exemptions from suspension (undergraduates, permanent residents, spouses of citizens/LPRs, military families, fields not contributing to military-civil fusion, law enforcement and national interest cases)",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2020-06-01"
+    },
+    {
+      "policy_category": "Protection / humanitarian",
+      "provision_title": "Preservation of the right to seek asylum, refugee status, withholding of removal and Convention Against Torture protection",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2020-06-01"
+    }
+  ],
+  "created": "2026-11-25T20:25:17.027681"
+}

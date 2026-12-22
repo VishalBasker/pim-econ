@@ -1,0 +1,109 @@
+method,ground_truth_id,document_id,dimension,gt_score,found,pred_score,pred_scores_all,gt_effective_date,date_match
+rule_based,GT-GBR-01-2,GBR-01,Visa accessibility,1,1,0,0,2020-10-05,0
+rule_based,GT-GBR-01-1,GBR-01,Financial accessibility,1,1,0,0,2020-10-05,0
+rule_based,GT-GBR-03-6,GBR-03,Dependants/family access,-2,1,-1,-1,2024-01-01,0
+rule_based,GT-GBR-03-5,GBR-03,Graduate migration pathway,-1,1,-1,-1,2023-07-17,0
+rule_based,GT-GBR-04-6,GBR-04,Dependants/family access,-2,1,-1,-1,2024-01-01,0
+rule_based,GT-GBR-04-5,GBR-04,Graduate migration pathway,-1,0,,,,
+rule_based,GT-CAN-01-2,CAN-01,Visa accessibility,-2,1,-1,-1,2024-01-22,0
+rule_based,GT-CAN-01-4,CAN-01,Post-study work opportunities,0,1,-1,-1,2024-09-01,1
+rule_based,GT-CAN-01-6,CAN-01,Dependants/family access,-2,1,0,0,,
+rule_based,GT-CAN-02-1,CAN-02,Financial accessibility,-1,1,-1,-1,2024-01-01,0
+rule_based,GT-CAN-02-3,CAN-02,Work rights during study,-1,1,1,1,2024-04-30,1
+rule_based,GT-CAN-02-4,CAN-02,Post-study work opportunities,-1,1,1,1,2024-09-01,0
+rule_based,GT-CAN-02-2,CAN-02,Visa accessibility,0,1,-1,-1,2023-12-01,0
+rule_based,GT-CAN-03-3,CAN-03,Work rights during study,1,1,1,1,,
+rule_based,GT-CAN-03-2,CAN-03,Visa accessibility,-1,1,-1,-1,,
+rule_based,GT-AUS-02-3,AUS-02,Work rights during study,-1,1,-1,-1,2023-07-01,1
+rule_based,GT-AUS-03-1,AUS-03,Financial accessibility,-1,1,0,0,2024-05-10,1
+rule_based,GT-AUS-03-2,AUS-03,Visa accessibility,-1,1,-1,-1,2024-07-01,0
+rule_based,GT-AUS-03-4,AUS-03,Post-study work opportunities,-1,1,-1,-1,2024-07-01,0
+rule_based,GT-AUS-03-5,AUS-03,Graduate migration pathway,1,0,,,,
+rule_based,GT-AUS-04-2,AUS-04,Visa accessibility,0,1,0,0,2024-03-23,1
+rule_based,GT-AUS-06-4,AUS-06,Post-study work opportunities,-2,1,1,1,2024-07-01,1
+rule_based,GT-AUS-06-5,AUS-06,Graduate migration pathway,-1,1,-1,-1,2024-07-01,0
+rule_based,GT-USA-02-2,USA-02,Visa accessibility,-1,1,1,1,,
+rule_based,GT-USA-02-4,USA-02,Post-study work opportunities,-1,1,1,1,,
+rule_based,GT-USA-03-2,USA-03,Visa accessibility,-2,1,-1,-1,2020-07-06,0
+rule_based,GT-USA-04-2,USA-04,Visa accessibility,-1,1,-1,-1,2020-06-01,0
+llm_basic_prompt (strict),GT-GBR-01-2,GBR-01,Visa accessibility,1,0,,,2020-10-05,
+llm_basic_prompt (strict),GT-GBR-01-1,GBR-01,Financial accessibility,1,0,,,2020-10-05,
+llm_basic_prompt (strict),GT-GBR-03-6,GBR-03,Dependants/family access,-2,0,,,2024-01-01,
+llm_basic_prompt (strict),GT-GBR-03-5,GBR-03,Graduate migration pathway,-1,0,,,2023-07-17,
+llm_basic_prompt (strict),GT-GBR-04-6,GBR-04,Dependants/family access,-2,0,,,2024-01-01,
+llm_basic_prompt (strict),GT-GBR-04-5,GBR-04,Graduate migration pathway,-1,0,,,,
+llm_basic_prompt (strict),GT-CAN-01-2,CAN-01,Visa accessibility,-2,0,,,2024-01-22,
+llm_basic_prompt (strict),GT-CAN-01-4,CAN-01,Post-study work opportunities,0,0,,,2024-09-01,
+llm_basic_prompt (strict),GT-CAN-01-6,CAN-01,Dependants/family access,-2,0,,,,
+llm_basic_prompt (strict),GT-CAN-02-1,CAN-02,Financial accessibility,-1,0,,,2024-01-01,
+llm_basic_prompt (strict),GT-CAN-02-3,CAN-02,Work rights during study,-1,1,0,-1 1,2024-04-30,1
+llm_basic_prompt (strict),GT-CAN-02-4,CAN-02,Post-study work opportunities,-1,0,,,2024-09-01,
+llm_basic_prompt (strict),GT-CAN-02-2,CAN-02,Visa accessibility,0,0,,,2023-12-01,
+llm_basic_prompt (strict),GT-CAN-03-3,CAN-03,Work rights during study,1,1,1,1,,
+llm_basic_prompt (strict),GT-CAN-03-2,CAN-03,Visa accessibility,-1,0,,,,
+llm_basic_prompt (strict),GT-AUS-02-3,AUS-02,Work rights during study,-1,1,1,-1 1 1,2023-07-01,1
+llm_basic_prompt (strict),GT-AUS-03-1,AUS-03,Financial accessibility,-1,0,,,2024-05-10,
+llm_basic_prompt (strict),GT-AUS-03-2,AUS-03,Visa accessibility,-1,0,,,2024-07-01,
+llm_basic_prompt (strict),GT-AUS-03-4,AUS-03,Post-study work opportunities,-1,0,,,2024-07-01,
+llm_basic_prompt (strict),GT-AUS-03-5,AUS-03,Graduate migration pathway,1,0,,,,
+llm_basic_prompt (strict),GT-AUS-04-2,AUS-04,Visa accessibility,0,0,,,2024-03-23,
+llm_basic_prompt (strict),GT-AUS-06-4,AUS-06,Post-study work opportunities,-2,0,,,2024-07-01,
+llm_basic_prompt (strict),GT-AUS-06-5,AUS-06,Graduate migration pathway,-1,0,,,2024-07-01,
+llm_basic_prompt (strict),GT-USA-02-2,USA-02,Visa accessibility,-1,0,,,,
+llm_basic_prompt (strict),GT-USA-02-4,USA-02,Post-study work opportunities,-1,0,,,,
+llm_basic_prompt (strict),GT-USA-03-2,USA-03,Visa accessibility,-2,0,,,2020-07-06,
+llm_basic_prompt (strict),GT-USA-04-2,USA-04,Visa accessibility,-1,0,,,2020-06-01,
+llm_basic_prompt (mapped),GT-GBR-01-2,GBR-01,Visa accessibility,1,1,0,1 0 -1 1 0,2020-10-05,1
+llm_basic_prompt (mapped),GT-GBR-01-1,GBR-01,Financial accessibility,1,1,1,1 1 1,2020-10-05,1
+llm_basic_prompt (mapped),GT-GBR-03-6,GBR-03,Dependants/family access,-2,1,0,-2 1,2024-01-01,0
+llm_basic_prompt (mapped),GT-GBR-03-5,GBR-03,Graduate migration pathway,-1,0,,,2023-07-17,
+llm_basic_prompt (mapped),GT-GBR-04-6,GBR-04,Dependants/family access,-2,1,0,-2 1,2024-01-01,1
+llm_basic_prompt (mapped),GT-GBR-04-5,GBR-04,Graduate migration pathway,-1,0,,,,
+llm_basic_prompt (mapped),GT-CAN-01-2,CAN-01,Visa accessibility,-2,1,-1,-2 -1 -1,2024-01-22,1
+llm_basic_prompt (mapped),GT-CAN-01-4,CAN-01,Post-study work opportunities,0,1,0,-1 1,2024-09-01,1
+llm_basic_prompt (mapped),GT-CAN-01-6,CAN-01,Dependants/family access,-2,1,-1,-1,,
+llm_basic_prompt (mapped),GT-CAN-02-1,CAN-02,Financial accessibility,-1,1,-1,-1,2024-01-01,1
+llm_basic_prompt (mapped),GT-CAN-02-3,CAN-02,Work rights during study,-1,1,0,-1 1,2024-04-30,1
+llm_basic_prompt (mapped),GT-CAN-02-4,CAN-02,Post-study work opportunities,-1,1,-1,-1 -1 -2,2024-09-01,1
+llm_basic_prompt (mapped),GT-CAN-02-2,CAN-02,Visa accessibility,0,1,-1,-2 -1 1,2023-12-01,1
+llm_basic_prompt (mapped),GT-CAN-03-3,CAN-03,Work rights during study,1,1,1,1,,
+llm_basic_prompt (mapped),GT-CAN-03-2,CAN-03,Visa accessibility,-1,1,-1,-1 -1,,
+llm_basic_prompt (mapped),GT-AUS-02-3,AUS-02,Work rights during study,-1,1,1,-1 1 1,2023-07-01,1
+llm_basic_prompt (mapped),GT-AUS-03-1,AUS-03,Financial accessibility,-1,1,-1,-1,2024-05-10,1
+llm_basic_prompt (mapped),GT-AUS-03-2,AUS-03,Visa accessibility,-1,1,-1,1 -1 -1 -2,2024-07-01,1
+llm_basic_prompt (mapped),GT-AUS-03-4,AUS-03,Post-study work opportunities,-1,1,-1,-1 1 -1,2024-07-01,1
+llm_basic_prompt (mapped),GT-AUS-03-5,AUS-03,Graduate migration pathway,1,0,,,,
+llm_basic_prompt (mapped),GT-AUS-04-2,AUS-04,Visa accessibility,0,1,-1,1 -1 -1 -1 -1 -1 -1,2024-03-23,1
+llm_basic_prompt (mapped),GT-AUS-06-4,AUS-06,Post-study work opportunities,-2,1,-1,-2 1 -2 -2 -1 -1 -1 0 1 1 -1 -2 -1,2024-07-01,1
+llm_basic_prompt (mapped),GT-AUS-06-5,AUS-06,Graduate migration pathway,-1,0,,,2024-07-01,
+llm_basic_prompt (mapped),GT-USA-02-2,USA-02,Visa accessibility,-1,1,-2,-2 -2 -1 -2 -2 -1 -1,,
+llm_basic_prompt (mapped),GT-USA-02-4,USA-02,Post-study work opportunities,-1,0,,,,
+llm_basic_prompt (mapped),GT-USA-03-2,USA-03,Visa accessibility,-2,1,-1,-2 -1 1 -2 -1,2020-07-06,1
+llm_basic_prompt (mapped),GT-USA-04-2,USA-04,Visa accessibility,-1,1,-1,-2 -2 -1 -1 1,2020-06-01,1
+llm_pim_econ,GT-GBR-01-2,GBR-01,Visa accessibility,1,1,1,-2 1 1 1 1 1 0 0,2020-10-05,1
+llm_pim_econ,GT-GBR-01-1,GBR-01,Financial accessibility,1,1,1,1 1 1,2020-10-05,1
+llm_pim_econ,GT-GBR-03-6,GBR-03,Dependants/family access,-2,1,-2,-2,2024-01-01,1
+llm_pim_econ,GT-GBR-03-5,GBR-03,Graduate migration pathway,-1,1,-1,-1,2023-07-17,1
+llm_pim_econ,GT-GBR-04-6,GBR-04,Dependants/family access,-2,1,-2,-2,2024-01-01,1
+llm_pim_econ,GT-GBR-04-5,GBR-04,Graduate migration pathway,-1,1,-1,-1 -1,,
+llm_pim_econ,GT-CAN-01-2,CAN-01,Visa accessibility,-2,1,0,-2 -1 0 0,2024-01-22,1
+llm_pim_econ,GT-CAN-01-4,CAN-01,Post-study work opportunities,0,1,0,-2 1,2024-09-01,1
+llm_pim_econ,GT-CAN-01-6,CAN-01,Dependants/family access,-2,1,-2,-2,,
+llm_pim_econ,GT-CAN-02-1,CAN-02,Financial accessibility,-1,1,-1,-1,2024-01-01,1
+llm_pim_econ,GT-CAN-02-3,CAN-02,Work rights during study,-1,1,0,0,2024-04-30,0
+llm_pim_econ,GT-CAN-02-4,CAN-02,Post-study work opportunities,-1,1,-1,0 -1 -2,2024-09-01,1
+llm_pim_econ,GT-CAN-02-2,CAN-02,Visa accessibility,0,1,0,-2 0 1,2023-12-01,1
+llm_pim_econ,GT-CAN-03-3,CAN-03,Work rights during study,1,1,0,0 0,,
+llm_pim_econ,GT-CAN-03-2,CAN-03,Visa accessibility,-1,1,-1,-1 -1,,
+llm_pim_econ,GT-AUS-02-3,AUS-02,Work rights during study,-1,1,0,-1 0 0 0 0,2023-07-01,1
+llm_pim_econ,GT-AUS-03-1,AUS-03,Financial accessibility,-1,1,-1,-1,2024-05-10,1
+llm_pim_econ,GT-AUS-03-2,AUS-03,Visa accessibility,-1,1,0,1 0 -1 -2,2024-07-01,1
+llm_pim_econ,GT-AUS-03-4,AUS-03,Post-study work opportunities,-1,1,-1,-1 -1 -1,2024-07-01,1
+llm_pim_econ,GT-AUS-03-5,AUS-03,Graduate migration pathway,1,1,1,1,,
+llm_pim_econ,GT-AUS-04-2,AUS-04,Visa accessibility,0,1,-1,-1 -1,2024-03-23,1
+llm_pim_econ,GT-AUS-06-4,AUS-06,Post-study work opportunities,-2,1,-2,-2 -2 -1 -2,2024-07-01,1
+llm_pim_econ,GT-AUS-06-5,AUS-06,Graduate migration pathway,-1,0,,,2024-07-01,
+llm_pim_econ,GT-USA-02-2,USA-02,Visa accessibility,-1,1,-1,-2 -1 -1 -1 -2,,
+llm_pim_econ,GT-USA-02-4,USA-02,Post-study work opportunities,-1,0,,,,
+llm_pim_econ,GT-USA-03-2,USA-03,Visa accessibility,-2,1,-2,-2 -2 -1 -1 -2 0,2020-07-06,0
+llm_pim_econ,GT-USA-04-2,USA-04,Visa accessibility,-1,1,-1,-2 -1 -1 0,2020-06-01,1

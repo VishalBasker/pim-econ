@@ -1,0 +1,68 @@
+{
+  "document_id": "AUS-04",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Admission requirements / visa eligibility\",\"provision_title\":\"Genuine Student (GS) requirement replaces Genuine Temporary Entrant (GTE) requirement for student visa applications\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"23 March 2024\"},{\"policy_category\":\"Admission requirements / visa eligibility\",\"provision_title\":\"Applicants must demonstrate they are a genuine applicant for entry and stay as a student and that study is the primary reason for applying\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"23 March 2024\"},{\"policy_category\":\"Post-study pathways / permanent residence\",\"provision_title\":\"Future intentions to develop skills and later apply for permanent residence do not count against applicants under GS\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"23 March 2024\"},{\"policy_category\":\"Application procedures / documentation\",\"provision_title\":\"Online application GS questions on personal circumstances, course and provider choice, and course benefits, with 150-word limit per response, in English, preferred over a separate GS statement\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"23 March 2024\"},{\"policy_category\":\"Application procedures / documentation\",\"provision_title\":\"Supporting evidence required: previous study, Australian study history, employment, home-country ties, economic circumstances (12 months of employment or business records), with more weight given to evidenced statements\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"not stated\"},{\"policy_category\":\"Application assessment criteria\",\"provision_title\":\"Assessment of home-country situation, including reasons for not studying at home, personal ties, economic circumstances, military service commitments and political or civil unrest\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"not stated\"},{\"policy_category\":\"Application assessment criteria\",\"provision_title\":\"Assessment of knowledge of the course, provider and living in Australia, level of research, previous study, and value of the course to the applicant's future employment\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"not stated\"},{\"policy_category\":\"Application assessment criteria\",\"provision_title\":\"Assessment of immigration history, including visa and travel history, prior applications, refusals or cancellations, and compliance with visa conditions; for minors, the intentions of parent, guardian or spouse are considered\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"not stated\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Admission requirements / visa eligibility",
+      "provision_title": "Genuine Student (GS) requirement replaces Genuine Temporary Entrant (GTE) requirement for student visa applications",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "23 March 2024"
+    },
+    {
+      "policy_category": "Admission requirements / visa eligibility",
+      "provision_title": "Applicants must demonstrate they are a genuine applicant for entry and stay as a student and that study is the primary reason for applying",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "23 March 2024"
+    },
+    {
+      "policy_category": "Post-study pathways / permanent residence",
+      "provision_title": "Future intentions to develop skills and later apply for permanent residence do not count against applicants under GS",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "23 March 2024"
+    },
+    {
+      "policy_category": "Application procedures / documentation",
+      "provision_title": "Online application GS questions on personal circumstances, course and provider choice, and course benefits, with 150-word limit per response, in English, preferred over a separate GS statement",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "23 March 2024"
+    },
+    {
+      "policy_category": "Application procedures / documentation",
+      "provision_title": "Supporting evidence required: previous study, Australian study history, employment, home-country ties, economic circumstances (12 months of employment or business records), with more weight given to evidenced statements",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "not stated"
+    },
+    {
+      "policy_category": "Application assessment criteria",
+      "provision_title": "Assessment of home-country situation, including reasons for not studying at home, personal ties, economic circumstances, military service commitments and political or civil unrest",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "not stated"
+    },
+    {
+      "policy_category": "Application assessment criteria",
+      "provision_title": "Assessment of knowledge of the course, provider and living in Australia, level of research, previous study, and value of the course to the applicant's future employment",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "not stated"
+    },
+    {
+      "policy_category": "Application assessment criteria",
+      "provision_title": "Assessment of immigration history, including visa and travel history, prior applications, refusals or cancellations, and compliance with visa conditions; for minors, the intentions of parent, guardian or spouse are considered",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "not stated"
+    }
+  ],
+  "created": "2026-11-25T20:24:14.186551"
+}

@@ -1,0 +1,33 @@
+{
+  "document_id": "CAN-03",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Off-campus work hours capped at 24 hours per week during academic sessions (full-time work still allowed during scheduled breaks)\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2024-11-15\"},{\"policy_category\":\"Study permit conditions / institution transfers\",\"provision_title\":\"International students must apply and be approved for a new study permit before changing learning institutions\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-11-15\"},{\"policy_category\":\"Institutional oversight / compliance\",\"provision_title\":\"Designated learning institutions that fail to submit compliance reports or verify acceptance letters may be suspended from admitting new international students for up to one year\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-11-15\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Off-campus work hours capped at 24 hours per week during academic sessions (full-time work still allowed during scheduled breaks)",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2024-11-15"
+    },
+    {
+      "policy_category": "Study permit conditions / institution transfers",
+      "provision_title": "International students must apply and be approved for a new study permit before changing learning institutions",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-11-15"
+    },
+    {
+      "policy_category": "Institutional oversight / compliance",
+      "provision_title": "Designated learning institutions that fail to submit compliance reports or verify acceptance letters may be suspended from admitting new international students for up to one year",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-11-15"
+    }
+  ],
+  "created": "2026-11-25T20:23:10.176243"
+}

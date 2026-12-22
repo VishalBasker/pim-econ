@@ -1,0 +1,75 @@
+{
+  "document_id": "CAN-01",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Enrollment cap / admission quota\",\"provision_title\":\"Two-year intake cap on new international student study permit applications (approx. 360,000 approved permits in 2024, a 35% decrease from 2023), with provincial/territorial allocations\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"January 22, 2024\"},{\"policy_category\":\"Application requirements\",\"provision_title\":\"Provincial/territorial attestation letter required for every study permit application\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"January 22, 2024 (provinces/territories to establish process by March 31, 2024)\"},{\"policy_category\":\"Post-graduation work rights\",\"provision_title\":\"Graduates of curriculum licensing arrangement programs (private colleges delivering public college curriculum) no longer eligible for post-graduation work permit\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"September 1, 2024\"},{\"policy_category\":\"Post-graduation work rights\",\"provision_title\":\"Master's degree graduates to become eligible for a 3-year post-graduation work permit\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated (\\\"soon\\\")\"},{\"policy_category\":\"Family/dependent work rights\",\"provision_title\":\"Open work permits for spouses limited to international students in master's and doctoral programs; spouses of undergraduate and college students no longer eligible\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated (\\\"in the weeks ahead\\\")\"},{\"policy_category\":\"Financial requirements\",\"provision_title\":\"Updated (increased) cost-of-living requirement for study permit applicants\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"January 1, 2024\"},{\"policy_category\":\"Institutional verification / integrity\",\"provision_title\":\"Designated learning institutions must confirm every letter of acceptance directly with IRCC to prevent fraud\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"December 1, 2023\"},{\"policy_category\":\"Support / pathways for students\",\"provision_title\":\"Targeted pilots to help underrepresented cohorts of international students study in Canada\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2024 (intended)\"},{\"policy_category\":\"Permanent residence / labour transition\",\"provision_title\":\"Planned clear pathways to permanent residence for students with in-demand skills and new measures to transition students to the labour force\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated (\\\"in the coming months\\\")\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Enrollment cap / admission quota",
+      "provision_title": "Two-year intake cap on new international student study permit applications (approx. 360,000 approved permits in 2024, a 35% decrease from 2023), with provincial/territorial allocations",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "January 22, 2024"
+    },
+    {
+      "policy_category": "Application requirements",
+      "provision_title": "Provincial/territorial attestation letter required for every study permit application",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "January 22, 2024 (provinces/territories to establish process by March 31, 2024)"
+    },
+    {
+      "policy_category": "Post-graduation work rights",
+      "provision_title": "Graduates of curriculum licensing arrangement programs (private colleges delivering public college curriculum) no longer eligible for post-graduation work permit",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "September 1, 2024"
+    },
+    {
+      "policy_category": "Post-graduation work rights",
+      "provision_title": "Master's degree graduates to become eligible for a 3-year post-graduation work permit",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated (\"soon\")"
+    },
+    {
+      "policy_category": "Family/dependent work rights",
+      "provision_title": "Open work permits for spouses limited to international students in master's and doctoral programs; spouses of undergraduate and college students no longer eligible",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated (\"in the weeks ahead\")"
+    },
+    {
+      "policy_category": "Financial requirements",
+      "provision_title": "Updated (increased) cost-of-living requirement for study permit applicants",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "January 1, 2024"
+    },
+    {
+      "policy_category": "Institutional verification / integrity",
+      "provision_title": "Designated learning institutions must confirm every letter of acceptance directly with IRCC to prevent fraud",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "December 1, 2023"
+    },
+    {
+      "policy_category": "Support / pathways for students",
+      "provision_title": "Targeted pilots to help underrepresented cohorts of international students study in Canada",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2024 (intended)"
+    },
+    {
+      "policy_category": "Permanent residence / labour transition",
+      "provision_title": "Planned clear pathways to permanent residence for students with in-demand skills and new measures to transition students to the labour force",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated (\"in the coming months\")"
+    }
+  ],
+  "created": "2026-11-25T20:22:47.114427"
+}

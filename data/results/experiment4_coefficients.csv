@@ -1,0 +1,12 @@
+part,model,term,coef,se_HC1,p,n
+A (ln education revenue),A: Mobility only,ln_M,0.967,0.2449,0.0001,23
+A (ln education revenue),B: + Economic controls,ln_M,0.6718,0.2328,0.0039,23
+A (ln education revenue),C: + PROS,ln_M,0.6702,0.2414,0.0055,23
+A (ln education revenue),C: + PROS,pros,-0.1523,0.1648,0.3552,23
+A (ln education revenue),D: + PROS + PCM,ln_M,0.7079,0.2104,0.0008,23
+A (ln education revenue),D: + PROS + PCM,pros,0.0084,0.1353,0.9507,23
+A (ln education revenue),D: + PROS + PCM,pcm,0.1875,0.0877,0.0325,23
+"B (ln mobility), policy same year",policy-mobility,pros,0.2114,0.1717,0.2182,27
+"B (ln mobility), policy same year",policy-mobility,pcm,0.0874,0.0867,0.3134,27
+"B (ln mobility), policy lag 1 year",policy-mobility,pros_lag1,0.3946,0.1619,0.0148,23
+"B (ln mobility), policy lag 1 year",policy-mobility,pcm_lag1,0.0278,0.1291,0.8293,23

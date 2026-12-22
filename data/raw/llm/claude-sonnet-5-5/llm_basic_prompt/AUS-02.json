@@ -1,0 +1,47 @@
+{
+  "document_id": "AUS-02",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Reinstatement of fortnightly work hour cap at 48 hours (previously 40 hours before pandemic relaxation; pandemic-era unlimited hours ended)\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2023\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Transitional exemption: student visa holders already working in aged care on 9 May 2023 may work unrestricted hours in aged care\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Until 31 December 2023\"},{\"policy_category\":\"Work rights during study\",\"provision_title\":\"Continued exemption from work hours cap for Doctorate and master's by research students, and unlimited work during holiday breaks\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated (existing arrangements continue)\"},{\"policy_category\":\"Student rights and protection\",\"provision_title\":\"Government agreement to Post-Study Work Rights Report recommendations: consider student and graduate visa holders' needs in migrant worker exploitation reform package and provide information on Fair Work Ombudsman role\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Reform package expected in 2023\"},{\"policy_category\":\"Student rights and protection\",\"provision_title\":\"Assurance Protocol: students can seek Fair Work Ombudsman help without fear of visa cancellation even if they breached work conditions\",\"policy_direction\":\"supportive\",\"policy_score\":2,\"effective_date\":\"Not stated\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Reinstatement of fortnightly work hour cap at 48 hours (previously 40 hours before pandemic relaxation; pandemic-era unlimited hours ended)",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2023"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Transitional exemption: student visa holders already working in aged care on 9 May 2023 may work unrestricted hours in aged care",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Until 31 December 2023"
+    },
+    {
+      "policy_category": "Work rights during study",
+      "provision_title": "Continued exemption from work hours cap for Doctorate and master's by research students, and unlimited work during holiday breaks",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated (existing arrangements continue)"
+    },
+    {
+      "policy_category": "Student rights and protection",
+      "provision_title": "Government agreement to Post-Study Work Rights Report recommendations: consider student and graduate visa holders' needs in migrant worker exploitation reform package and provide information on Fair Work Ombudsman role",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Reform package expected in 2023"
+    },
+    {
+      "policy_category": "Student rights and protection",
+      "provision_title": "Assurance Protocol: students can seek Fair Work Ombudsman help without fear of visa cancellation even if they breached work conditions",
+      "policy_direction": "supportive",
+      "policy_score": 2,
+      "effective_date": "Not stated"
+    }
+  ],
+  "created": "2026-11-25T20:23:49.988518"
+}

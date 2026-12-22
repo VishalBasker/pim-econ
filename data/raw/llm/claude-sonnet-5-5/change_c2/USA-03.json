@@ -1,0 +1,14 @@
+{
+  "document_id": "USA-03",
+  "previous_document_id": "USA-04",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Visa accessibility\", \"score\": -2, \"reason\": \"For fall 2020, the State Department will not issue visas to students in fully online programs, and CBP will not admit them. Students already in the US in such programs must leave or transfer to in-person instruction, or face removal proceedings. This is a major new restriction on visa access and on maintaining status. The change is broader than the previous proclamation, which targeted only certain PRC nationals.\"}]}",
+  "changes": [
+    {
+      "dimension": "Visa accessibility",
+      "score": -2,
+      "reason": "For fall 2020, the State Department will not issue visas to students in fully online programs, and CBP will not admit them. Students already in the US in such programs must leave or transfer to in-person instruction, or face removal proceedings. This is a major new restriction on visa access and on maintaining status. The change is broader than the previous proclamation, which targeted only certain PRC nationals."
+    }
+  ],
+  "created": "2026-11-25T21:10:26.460229"
+}

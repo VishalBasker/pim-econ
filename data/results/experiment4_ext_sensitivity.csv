@@ -1,0 +1,9 @@
+variant,policy-mobility: PROS lag1 coef,p,model D: PROS coef,p (PROS),model D: PCM coef,p (PCM),model D adj_r2
+"baseline (equal, clipped)",0.3946,0.0148,0.0083,0.9508,0.1875,0.0325,0.922
+leave out financial,0.422,0.0061,0.0028,0.9841,0.173,0.0484,0.92
+leave out visa,0.3866,0.0075,0.011,0.938,0.1877,0.0348,0.921
+leave out work,0.3288,0.0148,0.007,0.9508,0.1712,0.0325,0.922
+leave out poststudy,0.4043,0.005,0.0065,0.9566,0.235,0.0072,0.926
+leave out migration,0.2995,0.0751,0.0344,0.7325,0.1926,0.0099,0.924
+leave out dependants,0.4312,0.0295,-0.0223,0.9005,0.1623,0.056,0.913
+"equal weights, no clipping",0.3075,0.0359,0.065,0.5406,0.182,0.0198,0.931

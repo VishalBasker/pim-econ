@@ -1,0 +1,29 @@
+{
+  "document_id": "CAN-02",
+  "previous_document_id": "",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\":[{\"dimension\":\"Visa accessibility\",\"score\":-2,\"reason\":\"A temporary two-year cap on study permit applications cuts approved study permits to about 360,000 in 2024, a 35% decrease from 2023, which sharply limits access to study permits.\"},{\"dimension\":\"Financial accessibility\",\"score\":-2,\"reason\":\"The cost-of-living proof-of-funds requirement rises to $20,635 for a single applicant in 2024 (75% of LICO). It will be indexed to LICO each year, so it is a substantially higher financial barrier.\"},{\"dimension\":\"Work rights during study\",\"score\":-1,\"reason\":\"The temporary waiver of the 20-hour weekly off-campus work limit is extended only to April 30, 2024. Work rights are therefore set to revert to the 20-hour cap, although expanding to 30 hours is under consideration.\"},{\"dimension\":\"Post-study work opportunities\",\"score\":-2,\"reason\":\"The temporary 18-month extension for expiring post-graduation work permits is ended, so graduates are limited to one PGWP. Online study time will no longer count toward PGWP length for students starting on or after September 1, 2024. A PGWP criteria reform is also planned.\"}]}",
+  "changes": [
+    {
+      "dimension": "Visa accessibility",
+      "score": -2,
+      "reason": "A temporary two-year cap on study permit applications cuts approved study permits to about 360,000 in 2024, a 35% decrease from 2023, which sharply limits access to study permits."
+    },
+    {
+      "dimension": "Financial accessibility",
+      "score": -2,
+      "reason": "The cost-of-living proof-of-funds requirement rises to $20,635 for a single applicant in 2024 (75% of LICO). It will be indexed to LICO each year, so it is a substantially higher financial barrier."
+    },
+    {
+      "dimension": "Work rights during study",
+      "score": -1,
+      "reason": "The temporary waiver of the 20-hour weekly off-campus work limit is extended only to April 30, 2024. Work rights are therefore set to revert to the 20-hour cap, although expanding to 30 hours is under consideration."
+    },
+    {
+      "dimension": "Post-study work opportunities",
+      "score": -2,
+      "reason": "The temporary 18-month extension for expiring post-graduation work permits is ended, so graduates are limited to one PGWP. Online study time will no longer count toward PGWP length for students starting on or after September 1, 2024. A PGWP criteria reform is also planned."
+    }
+  ],
+  "created": "2026-11-25T21:10:05.620339"
+}

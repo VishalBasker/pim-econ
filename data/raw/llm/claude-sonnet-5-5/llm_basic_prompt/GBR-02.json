@@ -1,0 +1,110 @@
+{
+  "document_id": "GBR-02",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Post-study work\",\"provision_title\":\"Introduction of the Graduate route: 2 years of work or job search at any skill level (3 years for doctorates) after completing an eligible UK degree\",\"policy_direction\":\"supportive\",\"policy_score\":2,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Graduate route eligibility conditions: in-country application, sponsor must be a higher education provider with a track record of compliance, minimum UK study period, suitability and criminality/immigration-breach disqualification, no repeat grants\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Covid-19 flexibility: distance learning outside the UK does not disqualify students from the Graduate route, depending on course start and UK entry dates\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Graduate route permits full-time work and switching into skilled work routes, but study on a Student-route-level course with a student sponsor is not allowed\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Dependants\",\"provision_title\":\"Graduate route dependants limited to existing dependants (and children born in the UK during Student or Graduate permission); no new dependants\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Closure of the Doctorate Extension Scheme on opening of the Graduate route; right of in-country administrative review added for Graduate applications\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Work transition\",\"provision_title\":\"Skilled Worker 'new entrant' criteria expanded to include former Graduate route holders, with Graduate time counting toward the four-year new entrant period\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Work transition\",\"provision_title\":\"Visitor permission no longer counts as 'most recent permission', so short visits do not disqualify former students from new entrant status\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Security screening\",\"provision_title\":\"ATAS requirement expanded to researchers on sponsored work routes in postgraduate research roles in sensitive subjects; existing ATAS condition clarified for Graduate route and visitors\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Student route\",\"provision_title\":\"Academic progress requirement: students on integrated Master's/PhD programmes who complete the lower-level qualification are not prevented from meeting the requirement\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Dependants\",\"provision_title\":\"New rule ST35.5: Student dependant applicants must show they hold the required funds\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Child student parents\",\"provision_title\":\"Parent of a Child Student applicants can rely on funds held by their partner, whether or not the partner is in the UK\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Fees and appeals\",\"provision_title\":\"Administrative review of entry clearance refusals requires payment of a specified fee, in line with other administrative reviews\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2021-04-01\"},{\"policy_category\":\"Fees and appeals\",\"provision_title\":\"Short-term Student (English Language) rule STS 8.2 deleted, as it wrongly stated that a refusal carried a right of administrative review\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2021-04-01\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Introduction of the Graduate route: 2 years of work or job search at any skill level (3 years for doctorates) after completing an eligible UK degree",
+      "policy_direction": "supportive",
+      "policy_score": 2,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Graduate route eligibility conditions: in-country application, sponsor must be a higher education provider with a track record of compliance, minimum UK study period, suitability and criminality/immigration-breach disqualification, no repeat grants",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Covid-19 flexibility: distance learning outside the UK does not disqualify students from the Graduate route, depending on course start and UK entry dates",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Graduate route permits full-time work and switching into skilled work routes, but study on a Student-route-level course with a student sponsor is not allowed",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Dependants",
+      "provision_title": "Graduate route dependants limited to existing dependants (and children born in the UK during Student or Graduate permission); no new dependants",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Closure of the Doctorate Extension Scheme on opening of the Graduate route; right of in-country administrative review added for Graduate applications",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Work transition",
+      "provision_title": "Skilled Worker 'new entrant' criteria expanded to include former Graduate route holders, with Graduate time counting toward the four-year new entrant period",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Work transition",
+      "provision_title": "Visitor permission no longer counts as 'most recent permission', so short visits do not disqualify former students from new entrant status",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Security screening",
+      "provision_title": "ATAS requirement expanded to researchers on sponsored work routes in postgraduate research roles in sensitive subjects; existing ATAS condition clarified for Graduate route and visitors",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Student route",
+      "provision_title": "Academic progress requirement: students on integrated Master's/PhD programmes who complete the lower-level qualification are not prevented from meeting the requirement",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Dependants",
+      "provision_title": "New rule ST35.5: Student dependant applicants must show they hold the required funds",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Child student parents",
+      "provision_title": "Parent of a Child Student applicants can rely on funds held by their partner, whether or not the partner is in the UK",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Fees and appeals",
+      "provision_title": "Administrative review of entry clearance refusals requires payment of a specified fee, in line with other administrative reviews",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2021-04-01"
+    },
+    {
+      "policy_category": "Fees and appeals",
+      "provision_title": "Short-term Student (English Language) rule STS 8.2 deleted, as it wrongly stated that a refusal carried a right of administrative review",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2021-04-01"
+    }
+  ],
+  "created": "2026-11-25T20:22:07.179706"
+}

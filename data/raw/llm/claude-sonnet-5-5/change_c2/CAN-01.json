@@ -1,0 +1,29 @@
+{
+  "document_id": "CAN-01",
+  "previous_document_id": "",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Visa accessibility\", \"score\": -2, \"reason\": \"A cap on new study permit applications cuts approvals by about 35% to roughly 360,000 in 2024. Every application now also needs a provincial or territorial attestation letter. Master's, doctoral and K-12 students, renewals and current permit holders are exempt.\"}, {\"dimension\": \"Financial accessibility\", \"score\": -1, \"reason\": \"The cost-of-living (proof of funds) requirement for study permit applicants was updated on January 1, 2024 to reflect the true cost of living. This raises the financial threshold for applicants. It is listed as a recent measure rather than announced in this release.\"}, {\"dimension\": \"Post-study work opportunities\", \"score\": -1, \"reason\": \"From September 1, 2024, students in curriculum licensing arrangement programs lose PGWP eligibility. Master's graduates become eligible for a 3-year PGWP, which is a benefit but affects a smaller group. The net effect is moderately restrictive.\"}, {\"dimension\": \"Dependants/family access\", \"score\": -2, \"reason\": \"Open work permits for spouses are limited to students in master's and doctoral programs. Spouses of undergraduate and college students are no longer eligible.\"}]}",
+  "changes": [
+    {
+      "dimension": "Visa accessibility",
+      "score": -2,
+      "reason": "A cap on new study permit applications cuts approvals by about 35% to roughly 360,000 in 2024. Every application now also needs a provincial or territorial attestation letter. Master's, doctoral and K-12 students, renewals and current permit holders are exempt."
+    },
+    {
+      "dimension": "Financial accessibility",
+      "score": -1,
+      "reason": "The cost-of-living (proof of funds) requirement for study permit applicants was updated on January 1, 2024 to reflect the true cost of living. This raises the financial threshold for applicants. It is listed as a recent measure rather than announced in this release."
+    },
+    {
+      "dimension": "Post-study work opportunities",
+      "score": -1,
+      "reason": "From September 1, 2024, students in curriculum licensing arrangement programs lose PGWP eligibility. Master's graduates become eligible for a 3-year PGWP, which is a benefit but affects a smaller group. The net effect is moderately restrictive."
+    },
+    {
+      "dimension": "Dependants/family access",
+      "score": -2,
+      "reason": "Open work permits for spouses are limited to students in master's and doctoral programs. Spouses of undergraduate and college students are no longer eligible."
+    }
+  ],
+  "created": "2026-11-25T21:10:01.933573"
+}

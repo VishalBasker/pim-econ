@@ -1,0 +1,24 @@
+{
+  "document_id": "USA-02",
+  "previous_document_id": "USA-05",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Visa accessibility\", \"score\": -2, \"reason\": \"Replaces admission for duration of status with a fixed admission period capped at 4 years. Students must file an extension of stay with USCIS, including biometrics, to remain longer. This adds adjudication risk, cost and unlawful-presence exposure. It also restricts program changes and transfers (first-year lock-in, no changes at graduate level, no moves to the same or a lower level) and caps language study at 24 months.\"}, {\"dimension\": \"Post-study work opportunities\", \"score\": -1, \"reason\": \"Cuts the grace period after program or post-completion OPT from 60 to 30 days. Fixed admission dates mean OPT and STEM OPT need an extension of stay, and work authorization lapses if the extension is pending. The proposal does include a limited auto-extension of work authorization of up to 240 days.\"}, {\"dimension\": \"Work rights during study\", \"score\": -1, \"reason\": \"Fixed admission periods put on-campus and off-campus work authorization at risk of lapsing when an extension of stay is pending. The mitigation is limited: an auto-extension of up to 240 days for employment based on economic hardship.\"}]}",
+  "changes": [
+    {
+      "dimension": "Visa accessibility",
+      "score": -2,
+      "reason": "Replaces admission for duration of status with a fixed admission period capped at 4 years. Students must file an extension of stay with USCIS, including biometrics, to remain longer. This adds adjudication risk, cost and unlawful-presence exposure. It also restricts program changes and transfers (first-year lock-in, no changes at graduate level, no moves to the same or a lower level) and caps language study at 24 months."
+    },
+    {
+      "dimension": "Post-study work opportunities",
+      "score": -1,
+      "reason": "Cuts the grace period after program or post-completion OPT from 60 to 30 days. Fixed admission dates mean OPT and STEM OPT need an extension of stay, and work authorization lapses if the extension is pending. The proposal does include a limited auto-extension of work authorization of up to 240 days."
+    },
+    {
+      "dimension": "Work rights during study",
+      "score": -1,
+      "reason": "Fixed admission periods put on-campus and off-campus work authorization at risk of lapsing when an extension of stay is pending. The mitigation is limited: an auto-extension of up to 240 days for employment based on economic hardship."
+    }
+  ],
+  "created": "2026-11-25T21:10:24.051009"
+}

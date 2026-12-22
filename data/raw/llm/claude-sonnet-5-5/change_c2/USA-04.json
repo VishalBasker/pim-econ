@@ -1,0 +1,14 @@
+{
+  "document_id": "USA-04",
+  "previous_document_id": "",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Visa accessibility\", \"score\": -2, \"reason\": \"Proclamation 10043 suspends entry on F and J visas for PRC nationals at graduate level or above who are linked to entities that support China's 'military-civil fusion strategy'. It also lets the Secretary of State consider revoking visas of those already in the US. Exceptions are narrow and discretionary, so the restriction is strong for the affected group.\"}]}",
+  "changes": [
+    {
+      "dimension": "Visa accessibility",
+      "score": -2,
+      "reason": "Proclamation 10043 suspends entry on F and J visas for PRC nationals at graduate level or above who are linked to entities that support China's 'military-civil fusion strategy'. It also lets the Secretary of State consider revoking visas of those already in the US. Exceptions are narrow and discretionary, so the restriction is strong for the affected group."
+    }
+  ],
+  "created": "2026-11-25T21:10:28.147143"
+}

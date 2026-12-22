@@ -1,0 +1,4 @@
+method,pred_changes,gt_changes,TP,FP,FN,change_precision,change_recall,change_F1,direction_accuracy,magnitude_agreement,note
+C1,39,24,21,18,3,53.8,87.5,66.7,57.1,57.1,13 documents
+C2,27,24,21,6,3,77.8,87.5,82.4,95.2,76.2,13 documents; model claude-sonnet-5-5
+Ours,22,24,17,5,7,77.3,70.8,73.9,100.0,100.0,13 documents; model claude-sonnet-5-5

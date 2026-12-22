@@ -1,0 +1,68 @@
+{
+  "document_id": "CAN-04",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Enrollment caps / admissions limits\",\"provision_title\":\"Further 10% reduction of international student study permit intake cap for 2025 (to 437,000 from 485,000), with cap stabilized at the 2025 level for 2026\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"2025 (cap for 2025; stabilized for 2026)\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Update to the Post-Graduation Work Permit Program to better align with immigration goals and labour market needs\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Fall 2024\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Minimum language proficiency (CLB 7 for university graduates, CLB 5 for college graduates) required for PGWP applicants\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-11-01\"},{\"policy_category\":\"Post-study work\",\"provision_title\":\"Graduates of public college programs in fields linked to long-term shortage occupations remain eligible for a PGWP of up to three years\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Family / dependent work rights\",\"provision_title\":\"Spousal work permit eligibility for master's students limited to those in programs at least 16 months long\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Later in 2024\"},{\"policy_category\":\"Enrollment caps / admissions limits\",\"provision_title\":\"Master's and doctoral students brought under the study permit cap and required to submit a provincial/territorial attestation letter\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2025-2026 intake cap\"},{\"policy_category\":\"Enrollment caps / admissions limits\",\"provision_title\":\"Approximately 12% of cap allocation spaces reserved for master's and doctoral students\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"2025-2026 intake cap\"},{\"policy_category\":\"Financial requirements\",\"provision_title\":\"Cost-of-living financial requirement for study permit applicants updated to better reflect true cost of living\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"2024-01-01\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Enrollment caps / admissions limits",
+      "provision_title": "Further 10% reduction of international student study permit intake cap for 2025 (to 437,000 from 485,000), with cap stabilized at the 2025 level for 2026",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "2025 (cap for 2025; stabilized for 2026)"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Update to the Post-Graduation Work Permit Program to better align with immigration goals and labour market needs",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Fall 2024"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Minimum language proficiency (CLB 7 for university graduates, CLB 5 for college graduates) required for PGWP applicants",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-11-01"
+    },
+    {
+      "policy_category": "Post-study work",
+      "provision_title": "Graduates of public college programs in fields linked to long-term shortage occupations remain eligible for a PGWP of up to three years",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Family / dependent work rights",
+      "provision_title": "Spousal work permit eligibility for master's students limited to those in programs at least 16 months long",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Later in 2024"
+    },
+    {
+      "policy_category": "Enrollment caps / admissions limits",
+      "provision_title": "Master's and doctoral students brought under the study permit cap and required to submit a provincial/territorial attestation letter",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2025-2026 intake cap"
+    },
+    {
+      "policy_category": "Enrollment caps / admissions limits",
+      "provision_title": "Approximately 12% of cap allocation spaces reserved for master's and doctoral students",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "2025-2026 intake cap"
+    },
+    {
+      "policy_category": "Financial requirements",
+      "provision_title": "Cost-of-living financial requirement for study permit applicants updated to better reflect true cost of living",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "2024-01-01"
+    }
+  ],
+  "created": "2026-11-25T20:23:23.363870"
+}

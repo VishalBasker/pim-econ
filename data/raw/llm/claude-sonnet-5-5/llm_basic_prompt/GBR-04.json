@@ -1,0 +1,47 @@
+{
+  "document_id": "GBR-04",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Family/dependants\",\"provision_title\":\"Ban on bringing dependants for international students, except postgraduate research courses and government-funded scholarship courses\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"1 January 2024\"},{\"policy_category\":\"Work rights / visa route integrity\",\"provision_title\":\"Ban on using the student visa as a backdoor route to work in the UK\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 January 2024\"},{\"policy_category\":\"Post-study work (Graduate route)\",\"provision_title\":\"Migration Advisory Committee commissioned to review the Graduate route to prevent abuse and protect quality of higher education\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Family/dependants\",\"provision_title\":\"Government to work with universities to design an alternative approach allowing dependants for some students while continuing to reduce net migration\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"},{\"policy_category\":\"Recruitment/attraction strategy\",\"provision_title\":\"Continued commitment to the International Education Strategy to attract the brightest and best international students\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"Not stated\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Family/dependants",
+      "provision_title": "Ban on bringing dependants for international students, except postgraduate research courses and government-funded scholarship courses",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "1 January 2024"
+    },
+    {
+      "policy_category": "Work rights / visa route integrity",
+      "provision_title": "Ban on using the student visa as a backdoor route to work in the UK",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 January 2024"
+    },
+    {
+      "policy_category": "Post-study work (Graduate route)",
+      "provision_title": "Migration Advisory Committee commissioned to review the Graduate route to prevent abuse and protect quality of higher education",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Family/dependants",
+      "provision_title": "Government to work with universities to design an alternative approach allowing dependants for some students while continuing to reduce net migration",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    },
+    {
+      "policy_category": "Recruitment/attraction strategy",
+      "provision_title": "Continued commitment to the International Education Strategy to attract the brightest and best international students",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "Not stated"
+    }
+  ],
+  "created": "2026-11-25T20:22:34.132689"
+}

@@ -1,0 +1,5 @@
+method,model,provisions_extracted_all_docs,taxonomy_valid_pct,evidence_given_pct,evidence_verified_pct,gt_docs,gt_pairs,pred_pairs,TP,FP,FN,precision,recall,F1,matched_gt_rows,gt_rows,score_exact_pct,score_within1_pct,direction_agree_pct,score_MAE,date_rows,date_exact_pct
+rule_based,,56,100.0,100.0,100.0,13,27,41,25,16,2,0.61,0.926,0.735,25,27,40.0,76.0,56.0,0.88,20,30.0
+llm_basic_prompt (strict),claude-sonnet-5-5,146,6.2,0.0,0.0,13,27,3,3,0,24,1.0,0.111,0.2,3,27,33.3,66.7,33.3,1.0,2,100.0
+llm_basic_prompt (mapped),claude-sonnet-5-5,146,6.2,0.0,0.0,13,27,32,22,10,5,0.688,0.815,0.746,22,27,45.5,86.4,68.2,0.682,18,94.4
+llm_pim_econ,claude-sonnet-5-5,109,100.0,100.0,97.2,13,27,34,25,9,2,0.735,0.926,0.82,25,27,76.0,96.0,76.0,0.28,19,89.5

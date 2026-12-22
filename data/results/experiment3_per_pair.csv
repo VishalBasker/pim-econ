@@ -1,0 +1,44 @@
+document_id,dimension,gt_score,C1,C2,Ours
+AUS-02,Visa accessibility,,-1,,
+AUS-02,Work rights during study,-1,-1,,
+AUS-03,Financial accessibility,-1,0,-2,-1
+AUS-03,Graduate migration pathway,1,,,1
+AUS-03,Post-study work opportunities,-1,-1,-1,-1
+AUS-03,Visa accessibility,-1,-1,-1,
+AUS-04,Dependants/family access,,0,,
+AUS-04,Graduate migration pathway,,1,,1
+AUS-04,Visa accessibility,0,0,-1,-1
+AUS-06,Dependants/family access,,1,-1,
+AUS-06,Graduate migration pathway,-1,-1,-1,
+AUS-06,Post-study work opportunities,-2,1,-2,-2
+AUS-06,Visa accessibility,,-1,,
+CAN-01,Dependants/family access,-2,0,-2,-2
+CAN-01,Financial accessibility,,,-1,-1
+CAN-01,Post-study work opportunities,0,-1,-1,
+CAN-01,Visa accessibility,-2,-1,-2,
+CAN-02,Financial accessibility,-1,-1,-2,-1
+CAN-02,Post-study work opportunities,-1,1,-2,-1
+CAN-02,Visa accessibility,0,-1,-2,
+CAN-02,Work rights during study,-1,,-1,
+CAN-03,Visa accessibility,-1,-1,-1,-1
+CAN-03,Work rights during study,1,1,-1,
+GBR-01,Dependants/family access,,0,,
+GBR-01,Financial accessibility,1,0,1,1
+GBR-01,Graduate migration pathway,,0,,1
+GBR-01,Visa accessibility,1,0,1,1
+GBR-03,Dependants/family access,-2,-1,-2,-2
+GBR-03,Financial accessibility,,-1,,
+GBR-03,Graduate migration pathway,-1,-1,-1,-1
+GBR-03,Visa accessibility,,0,,
+GBR-04,Dependants/family access,-2,-1,-2,-2
+GBR-04,Graduate migration pathway,-1,,,-1
+GBR-04,Visa accessibility,,-1,,
+USA-02,Dependants/family access,,1,,
+USA-02,Financial accessibility,,1,,-1
+USA-02,Graduate migration pathway,,1,,
+USA-02,Post-study work opportunities,-1,1,-1,
+USA-02,Visa accessibility,-1,1,-2,-1
+USA-02,Work rights during study,,1,-1,
+USA-03,Visa accessibility,-2,0,-2,-2
+USA-04,Dependants/family access,,0,,
+USA-04,Visa accessibility,-1,-1,-2,-1

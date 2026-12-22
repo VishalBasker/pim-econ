@@ -1,0 +1,6 @@
+.env
+*.env
+__pycache__/
+*.pyc
+data/labelling/
+data/policy_docs/

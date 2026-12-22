@@ -1,0 +1,14 @@
+{
+  "document_id": "GBR-04",
+  "previous_document_id": "GBR-03",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Dependants/family access\", \"score\": -2, \"reason\": \"From 1 January 2024 the restriction takes effect: international students on courses starting from that date can no longer bring dependants. The only exceptions are postgraduate research courses and government-funded scholarship students. The July 2023 rules had already laid this change, so this document brings it into practical effect.\"}]}",
+  "changes": [
+    {
+      "dimension": "Dependants/family access",
+      "score": -2,
+      "reason": "From 1 January 2024 the restriction takes effect: international students on courses starting from that date can no longer bring dependants. The only exceptions are postgraduate research courses and government-funded scholarship students. The July 2023 rules had already laid this change, so this document brings it into practical effect."
+    }
+  ],
+  "created": "2026-11-25T21:10:20.357313"
+}

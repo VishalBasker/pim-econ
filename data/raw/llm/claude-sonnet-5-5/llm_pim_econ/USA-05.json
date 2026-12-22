@@ -1,0 +1,31 @@
+{
+  "document_id": "USA-05",
+  "method": "llm_pim_econ",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "pim-econ-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\": [{\"policy_category\": \"Post-study work opportunities\", \"policy_subcategory\": \"STEM OPT extension eligibility (designated degree list)\", \"provision_title\": \"Addition of 22 fields of study to the DHS STEM Designated Degree Program List\", \"policy_provision\": \"DHS adds 22 new qualifying fields of study (CIP codes) to the STEM list, extending eligibility for the 24-month STEM OPT extension to F-1 graduates in those fields.\", \"evidence_text\": \"This notice announces that the Secretary of Homeland Security (Secretary) is amending the DHS STEM Designated Degree Program List by adding 22 qualifying fields of study and a corresponding Department of Education Classification of Instructional Programs (CIP) code for each.\", \"previous_policy_value\": \"F-1 students with degrees in fields not on the existing STEM list were not eligible to apply for the 24-month STEM OPT extension of post-completion OPT.\", \"current_policy_value\": \"F-1 students with degrees in the 22 newly added fields (e.g., Data Science, Business Analytics, Climate Science, Cloud Computing) can apply for the 24-month STEM OPT extension, provided they meet the other eligibility requirements.\", \"policy_direction\": \"supportive\", \"policy_score\": 1, \"score_reason\": \"Modest expansion: the list of degrees qualifying for the 24-month STEM OPT extension grows, but the length of the extension and the other eligibility conditions do not change. The notice is in force as of its stated adoption date, and no fields are removed.\", \"affected_population\": \"F-1 nonimmigrant students completing degrees in the newly added STEM fields who seek the 24-month STEM OPT extension\", \"impact_type\": \"conditional\", \"financial_impact_type\": \"none\", \"mobility_impact_type\": \"retention\", \"policy_announcement_date\": \"2022-01-21\", \"effective_date\": \"2022-01-21\", \"confidence_score\": 0.9}]}",
+  "provisions": [
+    {
+      "policy_category": "Post-study work opportunities",
+      "policy_subcategory": "STEM OPT extension eligibility (designated degree list)",
+      "provision_title": "Addition of 22 fields of study to the DHS STEM Designated Degree Program List",
+      "policy_provision": "DHS adds 22 new qualifying fields of study (CIP codes) to the STEM list, extending eligibility for the 24-month STEM OPT extension to F-1 graduates in those fields.",
+      "evidence_text": "This notice announces that the Secretary of Homeland Security (Secretary) is amending the DHS STEM Designated Degree Program List by adding 22 qualifying fields of study and a corresponding Department of Education Classification of Instructional Programs (CIP) code for each.",
+      "previous_policy_value": "F-1 students with degrees in fields not on the existing STEM list were not eligible to apply for the 24-month STEM OPT extension of post-completion OPT.",
+      "current_policy_value": "F-1 students with degrees in the 22 newly added fields (e.g., Data Science, Business Analytics, Climate Science, Cloud Computing) can apply for the 24-month STEM OPT extension, provided they meet the other eligibility requirements.",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "score_reason": "Modest expansion: the list of degrees qualifying for the 24-month STEM OPT extension grows, but the length of the extension and the other eligibility conditions do not change. The notice is in force as of its stated adoption date, and no fields are removed.",
+      "affected_population": "F-1 nonimmigrant students completing degrees in the newly added STEM fields who seek the 24-month STEM OPT extension",
+      "impact_type": "conditional",
+      "financial_impact_type": "none",
+      "mobility_impact_type": "retention",
+      "policy_announcement_date": "2022-01-21",
+      "effective_date": "2022-01-21",
+      "confidence_score": 0.9
+    }
+  ],
+  "created": "2026-11-25T20:35:49.753485"
+}

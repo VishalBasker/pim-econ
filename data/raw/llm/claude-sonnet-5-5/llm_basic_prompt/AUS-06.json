@@ -1,0 +1,103 @@
+{
+  "document_id": "AUS-06",
+  "method": "llm_basic_prompt",
+  "model": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "prompt_version": "basic-v1",
+  "truncated": false,
+  "raw_response": "{\"provisions\":[{\"policy_category\":\"Post-study work / graduate visa eligibility (age limit)\",\"provision_title\":\"Reduction of maximum age for Subclass 485 Temporary Graduate visa from under 50 to 35 or younger (PVEW and PHEW streams)\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work / graduate visa eligibility (age limit)\",\"provision_title\":\"Age exception retained (under 50) for Hong Kong and BN(O) passport holders and Masters (research)/PhD graduates\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work duration/extension\",\"provision_title\":\"Closure of the two-year 'nil' VAC Post-Study Work visa extension (PSWR extension) for select degree holders\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa pathways\",\"provision_title\":\"Closure of the Subclass 485 Replacement stream to new applications (previously open until 1 January 2027)\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa pathways\",\"provision_title\":\"Limit on subsequent visas: first-time applicants may hold only one initial and one second (regional) Post-Higher Education Work visa; only one Post-Vocational Education Work visa; no further subsequent visas\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa pathways\",\"provision_title\":\"Repeal of pathway from regional PSW visa to 'nil' VAC extension visa (clauses 485.236 and 485.237)\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa eligibility (qualification restriction)\",\"provision_title\":\"Restriction of Post-Vocational Education Work stream (formerly Graduate Work) to associate degree, diploma or trade qualification holders; higher education degree holders directed to Post-Higher Education Work stream; qualification must be closely related to nominated occupation\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa administration\",\"provision_title\":\"Renaming and simplification of streams (Graduate Work to Post-Vocational Education Work; Post-Study Work to Post-Higher Education Work)\",\"policy_direction\":\"supportive\",\"policy_score\":0,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa eligibility (student visa history)\",\"provision_title\":\"Removal of requirement that the applicant's first student visa be granted on an application made on or after 5 November 2011\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa pathways (transitional)\",\"provision_title\":\"Transitional pathways for existing PSW (including nil VAC extension), Replacement and first-visa holders to apply for subsequent Post-Higher Education Work (regional) visas; existing applications and visa holders unaffected\",\"policy_direction\":\"supportive\",\"policy_score\":1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa eligibility (skills assessment)\",\"provision_title\":\"Removal of 1 July 2022\u20131 July 2023 exemption from nominating a skilled occupation and skills assessment requirements for Post-Vocational Education Work stream\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Skilled graduate visa closure\",\"provision_title\":\"Closure of Subclass 476 (Skilled-Recognised Graduate) visa for overseas-trained engineering graduates to new applications\",\"policy_direction\":\"restrictive\",\"policy_score\":-2,\"effective_date\":\"1 July 2024\"},{\"policy_category\":\"Post-study work visa application requirements\",\"provision_title\":\"Removal of the 'in or outside Australia' application location concession for second PSW visa applicants (concession period ended 25 November 2023)\",\"policy_direction\":\"restrictive\",\"policy_score\":-1,\"effective_date\":\"25 November 2023 (given effect in regulations from 1 July 2024)\"}]}",
+  "provisions": [
+    {
+      "policy_category": "Post-study work / graduate visa eligibility (age limit)",
+      "provision_title": "Reduction of maximum age for Subclass 485 Temporary Graduate visa from under 50 to 35 or younger (PVEW and PHEW streams)",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work / graduate visa eligibility (age limit)",
+      "provision_title": "Age exception retained (under 50) for Hong Kong and BN(O) passport holders and Masters (research)/PhD graduates",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work duration/extension",
+      "provision_title": "Closure of the two-year 'nil' VAC Post-Study Work visa extension (PSWR extension) for select degree holders",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa pathways",
+      "provision_title": "Closure of the Subclass 485 Replacement stream to new applications (previously open until 1 January 2027)",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa pathways",
+      "provision_title": "Limit on subsequent visas: first-time applicants may hold only one initial and one second (regional) Post-Higher Education Work visa; only one Post-Vocational Education Work visa; no further subsequent visas",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa pathways",
+      "provision_title": "Repeal of pathway from regional PSW visa to 'nil' VAC extension visa (clauses 485.236 and 485.237)",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa eligibility (qualification restriction)",
+      "provision_title": "Restriction of Post-Vocational Education Work stream (formerly Graduate Work) to associate degree, diploma or trade qualification holders; higher education degree holders directed to Post-Higher Education Work stream; qualification must be closely related to nominated occupation",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa administration",
+      "provision_title": "Renaming and simplification of streams (Graduate Work to Post-Vocational Education Work; Post-Study Work to Post-Higher Education Work)",
+      "policy_direction": "supportive",
+      "policy_score": 0,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa eligibility (student visa history)",
+      "provision_title": "Removal of requirement that the applicant's first student visa be granted on an application made on or after 5 November 2011",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa pathways (transitional)",
+      "provision_title": "Transitional pathways for existing PSW (including nil VAC extension), Replacement and first-visa holders to apply for subsequent Post-Higher Education Work (regional) visas; existing applications and visa holders unaffected",
+      "policy_direction": "supportive",
+      "policy_score": 1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa eligibility (skills assessment)",
+      "provision_title": "Removal of 1 July 2022\u20131 July 2023 exemption from nominating a skilled occupation and skills assessment requirements for Post-Vocational Education Work stream",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Skilled graduate visa closure",
+      "provision_title": "Closure of Subclass 476 (Skilled-Recognised Graduate) visa for overseas-trained engineering graduates to new applications",
+      "policy_direction": "restrictive",
+      "policy_score": -2,
+      "effective_date": "1 July 2024"
+    },
+    {
+      "policy_category": "Post-study work visa application requirements",
+      "provision_title": "Removal of the 'in or outside Australia' application location concession for second PSW visa applicants (concession period ended 25 November 2023)",
+      "policy_direction": "restrictive",
+      "policy_score": -1,
+      "effective_date": "25 November 2023 (given effect in regulations from 1 July 2024)"
+    }
+  ],
+  "created": "2026-11-25T20:24:31.970868"
+}

@@ -1,0 +1,19 @@
+{
+  "document_id": "CAN-03",
+  "previous_document_id": "CAN-04",
+  "model_version": "claude-sonnet-5-5",
+  "raw_response": "{\"changes\": [{\"dimension\": \"Work rights during study\", \"score\": -1, \"reason\": \"Off-campus work is now capped at 24 hours per week while classes are in session. Before this, students could work an interim 20 hours per week, so the cap is an increase. Compared with the pre-2024 rules (unlimited hours were allowed temporarily), it is a restriction, and the document frames it as a fixed limit. Full-time work during scheduled breaks is retained.\"}, {\"dimension\": \"Visa accessibility\", \"score\": -1, \"reason\": \"Students must now apply for and be approved for a new study permit before changing institutions, which adds a barrier and reduces flexibility. DLIs that fail to submit compliance reports or verify acceptance letters can be suspended from admitting new international students for up to a year, which may limit the options open to applicants.\"}]}",
+  "changes": [
+    {
+      "dimension": "Work rights during study",
+      "score": -1,
+      "reason": "Off-campus work is now capped at 24 hours per week while classes are in session. Before this, students could work an interim 20 hours per week, so the cap is an increase. Compared with the pre-2024 rules (unlimited hours were allowed temporarily), it is a restriction, and the document frames it as a fixed limit. Full-time work during scheduled breaks is retained."
+    },
+    {
+      "dimension": "Visa accessibility",
+      "score": -1,
+      "reason": "Students must now apply for and be approved for a new study permit before changing institutions, which adds a barrier and reduces flexibility. DLIs that fail to submit compliance reports or verify acceptance letters can be suspended from admitting new international students for up to a year, which may limit the options open to applicants."
+    }
+  ],
+  "created": "2026-11-25T21:10:09.203448"
+}

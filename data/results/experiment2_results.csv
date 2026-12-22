@@ -1,0 +1,7 @@
+,A,B,Ours
+Answer correctness (1-5),3.7,3.7,4.87
+Evidence coverage (%),0.0,71.7,97.3
+Citation precision (%),0.0,51.8,65.4
+Citation recall (%),0.0,68.2,95.5
+Hallucination rate (%),96.7,3.3,0.0
+Reasoning quality (1-5),3.33,4.17,4.9
